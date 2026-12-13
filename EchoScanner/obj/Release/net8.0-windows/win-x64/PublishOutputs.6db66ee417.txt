@@ -1,0 +1,59 @@
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\appsettings.json
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\Check Anydesk.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\Check Fivem.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\CheckUefiSecureBootMismatch_OpenSavePidlMRU.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\CrashDumps-T-M.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\Deleted RPF.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\Detect Generic External.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\Detect Generic Spoofer.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\Detect Replace.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\Detect VmProtect.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\Detection DBG.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\dwm-prefetch-relaunch.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\Executed And Deleted.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\FiveMTaint-WinDef-MPLog.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\Generic Hide Method.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\Generic-Bypass-Detected.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\Generic-Cheat-Injection.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\Generic-Cheating-Detected-Loser.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\g_DriverCheck_PWSH.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\java-dropper-iqvw64e.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\LNK-cmd-Discord-FiveM.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\lolbin-d3dcompiler-injection.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\PowerShell-EventID-403.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\Prefetch Corrupted.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\Prefetch Deleted.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\Prefetch Files.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\prefetch-d3dx9-d3dx11.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\prefetch-gdi32full-integrity.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\Recently Compile Files.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\SysMain-prefetch-stale.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\TPM_WBCL_CurrentBoot_Logger_Detections.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\TranscodedWallpaper.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\Trash-Method-Bypass-NDS.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\USN-journal-320-328.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\USN-journal-IOCs.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\WER-d3dx-xinput-pyMeow.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\Windows Defender Status.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\Customs\Zero Compile Time.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\strings\Strings Appinfo.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\strings\Strings Brave.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\strings\Strings Chrome.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\strings\Strings Discord.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\strings\Strings DiscordCanary.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\strings\Strings DnsCache.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\strings\Strings DPS.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\strings\Strings Eventlog.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\strings\Strings Explorer.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\strings\Strings Lsass.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\strings\Strings Msedge.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\strings\Strings Nissrv.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\strings\Strings Opera.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\strings\Strings PcaSvc.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\strings\Strings Sysmain.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\strings\Strings Taskhostw.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\yara\01-cheat-brand-strings.yar
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\yara\02-process-injection.yar
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\yara\03-credential-dumping.yar
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\yara\04-known-cheat-artifacts.yar
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\win-x64\publish\EchoScanner.UI.exe

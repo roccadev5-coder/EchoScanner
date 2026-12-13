@@ -1,0 +1,419 @@
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\appsettings.json
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\EchoScanner.UI.exe
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\EchoScanner.UI.deps.json
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\EchoScanner.UI.runtimeconfig.json
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\EchoScanner.UI.dll
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\EchoScanner.UI.pdb
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Acornima.dll
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Jint.dll
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\System.CodeDom.dll
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\System.Management.dll
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\runtimes\win\lib\net8.0\System.Management.dll
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\EchoScanner.Core.dll
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\EchoScanner.Detectors.dll
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\EchoScanner.Core.pdb
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\EchoScanner.Detectors.pdb
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\obj\Release\net8.0-windows\EchoScanner.UI.csproj.AssemblyReference.cache
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\obj\Release\net8.0-windows\Views\CompletionView.baml
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\obj\Release\net8.0-windows\Views\ScanningView.baml
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\obj\Release\net8.0-windows\MainWindow.g.cs
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\obj\Release\net8.0-windows\Views\CompletionView.g.cs
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\obj\Release\net8.0-windows\Views\ScanningView.g.cs
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\obj\Release\net8.0-windows\App.g.cs
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\obj\Release\net8.0-windows\EchoScanner.UI_MarkupCompile.cache
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\obj\Release\net8.0-windows\EchoScanner.UI_MarkupCompile.lref
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\obj\Release\net8.0-windows\MainWindow.baml
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\obj\Release\net8.0-windows\EchoScanner.UI.g.resources
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\obj\Release\net8.0-windows\EchoScanner.UI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\obj\Release\net8.0-windows\EchoScanner.UI.AssemblyInfoInputs.cache
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\obj\Release\net8.0-windows\EchoScanner.UI.AssemblyInfo.cs
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\obj\Release\net8.0-windows\EchoScanner.UI.csproj.CoreCompileInputs.cache
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\obj\Release\net8.0-windows\EchoScan.588E2C32.Up2Date
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\obj\Release\net8.0-windows\EchoScanner.UI.dll
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\obj\Release\net8.0-windows\refint\EchoScanner.UI.dll
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\obj\Release\net8.0-windows\EchoScanner.UI.pdb
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\obj\Release\net8.0-windows\EchoScanner.UI.genruntimeconfig.cache
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\obj\Release\net8.0-windows\ref\EchoScanner.UI.dll
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\CheckUefiSecureBootMismatch_OpenSavePidlMRU.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\CrashDumps-T-M.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\dwm-prefetch-relaunch.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\FiveMTaint-WinDef-MPLog.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\Generic-Bypass-Detected.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\Generic-Cheat-Injection.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\Generic-Cheating-Detected-Loser.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\g_DriverCheck_PWSH.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\java-dropper-iqvw64e.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\LNK-cmd-Discord-FiveM.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\lolbin-d3dcompiler-injection.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\PowerShell-EventID-403.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\Prefetch Files.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\prefetch-d3dx9-d3dx11.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\prefetch-gdi32full-integrity.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\SysMain-prefetch-stale.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\TPM_WBCL_CurrentBoot_Logger_Detections.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\TranscodedWallpaper.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\Trash-Method-Bypass-NDS.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\USN-journal-320-328.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\USN-journal-IOCs.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\WER-d3dx-xinput-pyMeow.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\Check Anydesk.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\Check Fivem.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\Deleted RPF.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\Detect Generic External.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\Detect Generic Spoofer.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\Detect Replace.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\Detect VmProtect.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\Detection DBG.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\Executed And Deleted.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\Generic Hide Method.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\Prefetch Corrupted.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\Prefetch Deleted.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\Recently Compile Files.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\Windows Defender Status.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\Zero Compile Time.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\strings\Strings Appinfo.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\strings\Strings Brave.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\strings\Strings Chrome.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\strings\Strings Discord.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\strings\Strings DiscordCanary.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\strings\Strings DnsCache.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\strings\Strings DPS.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\strings\Strings Eventlog.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\strings\Strings Explorer.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\strings\Strings Lsass.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\strings\Strings Msedge.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\strings\Strings Nissrv.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\strings\Strings Opera.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\strings\Strings PcaSvc.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\strings\Strings Sysmain.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\strings\Strings Taskhostw.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\yara\01-cheat-brand-strings.yar
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\yara\02-process-injection.yar
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\yara\03-credential-dumping.yar
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\yara\04-known-cheat-artifacts.yar
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\obj\Release\net8.0-windows\Controls\EchoLogo.baml
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\obj\Release\net8.0-windows\Controls\EchoLogo.g.cs
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\obj\Release\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\Correlated Execution Removal.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\Correlated Private Game Thread.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\Correlated Writable Module Thread.js
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\strings\Correlated gameplay indicators.json
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\Customs\README-correlated.md
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\ThirdPartyNotices-ILSpy.txt
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\EchoScanner.StaticWorker.exe
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\EchoScanner.StaticWorker.dll
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\EchoScanner.StaticWorker.deps.json
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\EchoScanner.StaticWorker.runtimeconfig.json
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\ICSharpCode.Decompiler.dll
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\System.Collections.Immutable.dll
+C:\Users\CLianm\Downloads\Scan gay echo\EchoScanner\EchoScanner.UI\bin\Release\net8.0-windows\System.Reflection.Metadata.dll
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\Controls\EchoLogo.baml
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\Views\CompletionView.baml
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\Views\ScanningView.baml
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\Controls\EchoLogo.g.cs
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\MainWindow.g.cs
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\Views\CompletionView.g.cs
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\Views\ScanningView.g.cs
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\App.g.cs
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI_MarkupCompile.cache
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI_MarkupCompile.lref
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI.dll
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\refint\EchoScanner.UI.dll
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI.pdb
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\appsettings.json
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Check Anydesk.js
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Check Fivem.js
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\CheckUefiSecureBootMismatch_OpenSavePidlMRU.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Correlated Execution Removal.js
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Correlated Private Game Thread.js
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Correlated Writable Module Thread.js
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Deleted RPF.js
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Detect Generic External.js
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Detect Generic Spoofer.js
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Detect Replace.js
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Detect VmProtect.js
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Detection DBG.js
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Executed And Deleted.js
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\FiveMTaint-WinDef-MPLog.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Generic Hide Method.js
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Generic-Bypass-Detected.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Generic-Cheat-Injection.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Generic-Cheating-Detected-Loser.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\g_DriverCheck_PWSH.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\java-dropper-iqvw64e.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\lolbin-d3dcompiler-injection.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\PowerShell-EventID-403.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch Corrupted.js
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch Deleted.js
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch Files.js
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\README-correlated.md
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Recently Compile Files.js
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\TPM_WBCL_CurrentBoot_Logger_Detections.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Trash-Method-Bypass-NDS.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\USN-journal-320-328.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\USN-journal-IOCs.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\WER-d3dx-xinput-pyMeow.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Windows Defender Status.js
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Zero Compile Time.js
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Correlated gameplay indicators.json
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Appinfo.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Brave.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Chrome.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Discord.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings DiscordCanary.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings DnsCache.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings DPS.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Eventlog.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Explorer.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Lsass.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Msedge.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Nissrv.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Opera.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings PcaSvc.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Sysmain.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Taskhostw.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\01-cheat-brand-strings.yar
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\02-process-injection.yar
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\03-credential-dumping.yar
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\04-known-cheat-artifacts.yar
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.StaticWorker.exe
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.StaticWorker.dll
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.StaticWorker.deps.json
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.StaticWorker.runtimeconfig.json
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\CrashDumps-T-M.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\dwm-prefetch-relaunch.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\LNK-cmd-Discord-FiveM.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\prefetch-d3dx9-d3dx11.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\prefetch-gdi32full-integrity.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\SysMain-prefetch-stale.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\TranscodedWallpaper.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\CheckUefiSecureBootMismatch_OpenSavePidlMRU.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\CrashDumps-T-M.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\dwm-prefetch-relaunch.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\FiveMTaint-WinDef-MPLog.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Generic-Bypass-Detected.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Generic-Cheat-Injection.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Generic-Cheating-Detected-Loser.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\g_DriverCheck_PWSH.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\java-dropper-iqvw64e.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\LNK-cmd-Discord-FiveM.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\lolbin-d3dcompiler-injection.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\PowerShell-EventID-403.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\prefetch-d3dx9-d3dx11.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\prefetch-gdi32full-integrity.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\SysMain-prefetch-stale.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\TPM_WBCL_CurrentBoot_Logger_Detections.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\TranscodedWallpaper.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Trash-Method-Bypass-NDS.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\USN-journal-320-328.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\USN-journal-IOCs.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\WER-d3dx-xinput-pyMeow.txt
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.UI.exe
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.UI.deps.json
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.UI.runtimeconfig.json
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.UI.dll
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.UI.pdb
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\System.Management.dll
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.Core.pdb
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.Detectors.pdb
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI.csproj.AssemblyReference.cache
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\MainWindow.baml
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI.g.resources
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI.AssemblyInfoInputs.cache
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI.AssemblyInfo.cs
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI.csproj.CoreCompileInputs.cache
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScan.588E2C32.Up2Date
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI.genruntimeconfig.cache
+C:\Users\victo\Downloads\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\ref\EchoScanner.UI.dll
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\appsettings.json
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Amcache Cheat Family Names.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Amcache Executable Size Reduction.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Amcache Unsigned Executables.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Browser Memory Cheat Strings.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Cheat DLL Injection.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Cheat PE YARA Scan.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Check Anydesk.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Check Fivem.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\CheckUefiSecureBootMismatch_OpenSavePidlMRU.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Correlated Execution Removal.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Correlated Private Game Thread.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Correlated Writable Module Thread.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Crash Dump Cheat Strings.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\CrashDumps-T-M.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Critical Service State Check.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Defender Detection History Wiped.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Defender MPLog Taint.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Deleted RPF.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Detect Generic External.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Detect Generic Spoofer.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Detect Replace.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Detect VmProtect.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Detection DBG.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Discord ASAR Overrides.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Discord Sentry Scope Data.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Driver Install Log Strings.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\DusmSvc Module Whitelist.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\DWM Prefetch Relaunch.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\dwm-prefetch-relaunch.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\EFI Boot Loader Log Scan.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Emac ID Marker.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Evtx Cheat Archive String.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Executed And Deleted.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\FiveM Dump Cheat Loader YARA.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\FiveM Instance Cheat Files.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\FiveM Process Module Injection.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\FiveM Remote Directory.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\FiveMTaint-WinDef-MPLog.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Fonts Java Dropper.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Geist Test Probe.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Generic Bypass Method Checks.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Generic Cheat YARA Scan.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Generic Hide Method.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Generic-Bypass-Detected.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Generic-Cheat-Injection.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Generic-Cheating-Detected-Loser.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\GTA5 Windowed Setting.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\g_DriverCheck_PWSH.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\java-dropper-iqvw64e.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\LNK Shortcut Cheat Command.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\LNK-cmd-Discord-FiveM.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\lolbin-d3dcompiler-injection.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\MPLog PowerShell Commands.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\NVIDIA Cheat Overlay.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\NVIDIA Protected Processes.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\PowerShell-EventID-403.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch Corrupted.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch D3D Cluster Rules.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch D3D DLL Logs.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch Deleted.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch Deletion Recency.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch DirectX DLL Hit.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch DLL Cluster Cheat.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch File Integrity.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch Files.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch Loader Integrity.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch Path Tampering.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch Sec Change Sequence.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch System Tool Injection.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch Tool DirectX DLL Hit.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\prefetch-d3dx9-d3dx11.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\prefetch-gdi32full-integrity.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Process Memory Cheat Strings.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\PSReadline Directory Injection.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\README-correlated.md
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Recently Compile Files.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Recycle Bin Subdirectories.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Scheduled Task Cheat XML.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\scoot.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Scored Prefetch Candidates.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\ShadowPlay Capture Log.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Shimcache Cheat YARA Scan.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Startup Trash Method Bypass.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Steam Crash Dump YARA.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\SysMain Prefetch Stale.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\SysMain Prefetch Trash Bypass.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\SysMain-prefetch-stale.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\System32 DLL Injection Scan.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Temp Java Dropper.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Temp Log Hook Strings.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\TPM_WBCL_CurrentBoot_Logger_Detections.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Transcoded Wallpaper Timestamp.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\TranscodedWallpaper.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Trash Method Bypass Process.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Trash-Method-Bypass-NDS.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\UEFI Boot Entry Log Scan.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\UEFI Boot0001 Log Scan.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\UserAssist Cheat Executable.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\USN Deleted Temp Artifacts.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\USN Self Destruct Detection.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\USN-journal-320-328.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\USN-journal-IOCs.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\WER Report Cheat DLLs.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\WER-d3dx-xinput-pyMeow.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Windows Defender Status.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Zero Compile Time.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\CheckUefiSecureBootMismatch_OpenSavePidlMRU.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Correlated gameplay indicators.json
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\CrashDumps-T-M.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\dwm-prefetch-relaunch.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\FiveMTaint-WinDef-MPLog.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Generic-Bypass-Detected.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Generic-Cheat-Injection.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Generic-Cheating-Detected-Loser.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\g_DriverCheck_PWSH.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\java-dropper-iqvw64e.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\LNK-cmd-Discord-FiveM.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\lolbin-d3dcompiler-injection.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\PowerShell-EventID-403.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\prefetch-d3dx9-d3dx11.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\prefetch-gdi32full-integrity.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Appinfo.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Brave.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Chrome.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Discord.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings DiscordCanary.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings DnsCache.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings DPS.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Eventlog.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Explorer.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Lsass.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Msedge.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Nissrv.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Opera.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings PcaSvc.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Sysmain.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Taskhostw.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\SysMain-prefetch-stale.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\TPM_WBCL_CurrentBoot_Logger_Detections.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\TranscodedWallpaper.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Trash-Method-Bypass-NDS.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\USN-journal-320-328.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\USN-journal-IOCs.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\WER-d3dx-xinput-pyMeow.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\01-cheat-brand-strings.yar
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\02-process-injection.yar
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\03-credential-dumping.yar
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\04-known-cheat-artifacts.yar
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.StaticWorker.exe
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.StaticWorker.dll
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.StaticWorker.deps.json
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.StaticWorker.runtimeconfig.json
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.UI.exe
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.UI.deps.json
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.UI.runtimeconfig.json
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.UI.dll
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.UI.pdb
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\System.Management.dll
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.Core.pdb
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.Detectors.pdb
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI.csproj.AssemblyReference.cache
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\Controls\EchoLogo.baml
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\Views\CompletionView.baml
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\Views\ScanningView.baml
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\Controls\EchoLogo.g.cs
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\MainWindow.g.cs
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\Views\CompletionView.g.cs
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\Views\ScanningView.g.cs
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\App.g.cs
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI_MarkupCompile.cache
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI_MarkupCompile.lref
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\MainWindow.baml
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI.g.resources
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI.AssemblyInfoInputs.cache
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI.AssemblyInfo.cs
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI.csproj.CoreCompileInputs.cache
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScan.588E2C32.Up2Date
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI.dll
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\refint\EchoScanner.UI.dll
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI.pdb
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI.genruntimeconfig.cache
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\ref\EchoScanner.UI.dll
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Advanced Threat Hunting.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\echo-strings-a.json
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\echo-strings-b.json
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\echo-strings-original.json.disabled

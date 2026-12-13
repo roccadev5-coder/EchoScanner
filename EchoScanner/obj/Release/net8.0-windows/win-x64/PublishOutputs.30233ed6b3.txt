@@ -1,0 +1,4 @@
+C:\Users\victo\AppData\Local\Temp\EchoScannerBuild\EchoScanner.UI.pdb
+C:\Users\victo\AppData\Local\Temp\EchoScannerBuild\EchoScanner.Core.pdb
+C:\Users\victo\AppData\Local\Temp\EchoScannerBuild\EchoScanner.Detectors.pdb
+C:\Users\victo\AppData\Local\Temp\EchoScannerBuild\EchoScanner.UI.exe

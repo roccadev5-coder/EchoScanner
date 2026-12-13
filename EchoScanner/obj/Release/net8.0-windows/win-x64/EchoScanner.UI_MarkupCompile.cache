@@ -1,0 +1,20 @@
+﻿EchoScanner.UI
+
+
+winexe
+C#
+.cs
+C:\Users\victo\OneDrive\Desktop\Scan echo\EchoScanner\EchoScanner\obj\Release\net8.0-windows\win-x64\
+EchoScanner.UI
+none
+false
+TRACE;RELEASE;NET;NET8_0;NETCOREAPP
+C:\Users\victo\OneDrive\Desktop\Scan echo\EchoScanner\EchoScanner\App.xaml
+4515560588
+
+9-246197566
+204-569714810
+Controls\EchoLogo.xaml;MainWindow.xaml;Views\CompletionView.xaml;Views\ScanningView.xaml;
+
+False
+

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="EchoScanner.Core/EchoScanner.Core.csproj" />
+  <Project Path="EchoScanner.Detectors/EchoScanner.Detectors.csproj" />
+  <Project Path="EchoScanner.UI/EchoScanner.UI.csproj" />
+</Solution>

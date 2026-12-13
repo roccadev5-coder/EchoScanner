@@ -1,0 +1,157 @@
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\EchoScanner.UI.pdb
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\EchoScanner.Core.pdb
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\EchoScanner.Detectors.pdb
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\appsettings.json
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Advanced Threat Hunting.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Amcache Cheat Family Names.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Amcache Executable Size Reduction.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Amcache Unsigned Executables.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Browser Memory Cheat Strings.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Cheat DLL Injection.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Cheat PE YARA Scan.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Check Anydesk.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Check Fivem.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\CheckUefiSecureBootMismatch_OpenSavePidlMRU.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Correlated Execution Removal.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Correlated Private Game Thread.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Correlated Writable Module Thread.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Crash Dump Cheat Strings.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\CrashDumps-T-M.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Critical Service State Check.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Defender Detection History Wiped.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Defender MPLog Taint.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Deleted RPF.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Detect Generic External.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Detect Generic Spoofer.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Detect Replace.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Detect VmProtect.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Detection DBG.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Discord ASAR Overrides.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Discord Sentry Scope Data.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Driver Install Log Strings.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\DusmSvc Module Whitelist.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\DWM Prefetch Relaunch.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\dwm-prefetch-relaunch.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\EFI Boot Loader Log Scan.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Emac ID Marker.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Evtx Cheat Archive String.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Executed And Deleted.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\FiveM Dump Cheat Loader YARA.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\FiveM Instance Cheat Files.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\FiveM Process Module Injection.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\FiveM Remote Directory.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\FiveMTaint-WinDef-MPLog.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Fonts Java Dropper.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Geist Test Probe.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Generic Bypass Method Checks.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Generic Cheat YARA Scan.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Generic Hide Method.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Generic-Bypass-Detected.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Generic-Cheat-Injection.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Generic-Cheating-Detected-Loser.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\GTA5 Windowed Setting.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\g_DriverCheck_PWSH.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\java-dropper-iqvw64e.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\LNK Shortcut Cheat Command.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\LNK-cmd-Discord-FiveM.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\lolbin-d3dcompiler-injection.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\MPLog PowerShell Commands.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\NVIDIA Cheat Overlay.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\NVIDIA Protected Processes.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\PowerShell-EventID-403.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Prefetch Corrupted.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Prefetch D3D Cluster Rules.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Prefetch D3D DLL Logs.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Prefetch Deleted.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Prefetch Deletion Recency.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Prefetch DirectX DLL Hit.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Prefetch DLL Cluster Cheat.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Prefetch File Integrity.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Prefetch Files.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Prefetch Loader Integrity.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Prefetch Path Tampering.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Prefetch Sec Change Sequence.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Prefetch System Tool Injection.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Prefetch Tool DirectX DLL Hit.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\prefetch-d3dx9-d3dx11.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\prefetch-gdi32full-integrity.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Process Memory Cheat Strings.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\PSReadline Directory Injection.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\README-correlated.md
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Recently Compile Files.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Recycle Bin Subdirectories.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Scheduled Task Cheat XML.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\scoot.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Scored Prefetch Candidates.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\ShadowPlay Capture Log.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Shimcache Cheat YARA Scan.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Startup Trash Method Bypass.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Steam Crash Dump YARA.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\SysMain Prefetch Stale.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\SysMain Prefetch Trash Bypass.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\SysMain-prefetch-stale.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\System32 DLL Injection Scan.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Temp Java Dropper.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Temp Log Hook Strings.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\TPM_WBCL_CurrentBoot_Logger_Detections.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Transcoded Wallpaper Timestamp.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\TranscodedWallpaper.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Trash Method Bypass Process.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Trash-Method-Bypass-NDS.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\UEFI Boot Entry Log Scan.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\UEFI Boot0001 Log Scan.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\UserAssist Cheat Executable.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\USN Deleted Temp Artifacts.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\USN Self Destruct Detection.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\USN-journal-320-328.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\USN-journal-IOCs.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\WER Report Cheat DLLs.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\WER-d3dx-xinput-pyMeow.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Windows Defender Status.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\Customs\Zero Compile Time.js
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\CheckUefiSecureBootMismatch_OpenSavePidlMRU.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\Correlated gameplay indicators.json
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\CrashDumps-T-M.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\dwm-prefetch-relaunch.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\echo-strings-a.json
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\echo-strings-b.json
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\echo-strings-original.json.disabled
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\FiveMTaint-WinDef-MPLog.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\Generic-Bypass-Detected.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\Generic-Cheat-Injection.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\Generic-Cheating-Detected-Loser.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\g_DriverCheck_PWSH.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\java-dropper-iqvw64e.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\LNK-cmd-Discord-FiveM.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\lolbin-d3dcompiler-injection.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\PowerShell-EventID-403.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\prefetch-d3dx9-d3dx11.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\prefetch-gdi32full-integrity.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\Strings Appinfo.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\Strings Brave.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\Strings Chrome.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\Strings Discord.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\Strings DiscordCanary.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\Strings DnsCache.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\Strings DPS.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\Strings Eventlog.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\Strings Explorer.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\Strings Lsass.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\Strings Msedge.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\Strings Nissrv.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\Strings Opera.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\Strings PcaSvc.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\Strings Sysmain.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\Strings Taskhostw.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\SysMain-prefetch-stale.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\TPM_WBCL_CurrentBoot_Logger_Detections.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\TranscodedWallpaper.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\Trash-Method-Bypass-NDS.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\USN-journal-320-328.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\USN-journal-IOCs.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\strings\WER-d3dx-xinput-pyMeow.txt
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\yara\01-cheat-brand-strings.yar
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\yara\02-process-injection.yar
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\yara\03-credential-dumping.yar
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\yara\04-known-cheat-artifacts.yar
+C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\EchoScanner.UI.exe

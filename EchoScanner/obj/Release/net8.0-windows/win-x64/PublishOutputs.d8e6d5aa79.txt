@@ -1,0 +1,4 @@
+C:\Users\victo\OneDrive\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\EchoScanner.UI.pdb
+C:\Users\victo\OneDrive\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\EchoScanner.Core.pdb
+C:\Users\victo\OneDrive\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\EchoScanner.Detectors.pdb
+C:\Users\victo\OneDrive\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\win-x64\publish\EchoScanner.UI.exe

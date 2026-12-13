@@ -1,0 +1,10 @@
+[2026-12-12 03:32:14] System.IO.IOException: The process cannot access the file 'C:\Users\victo\OneDrive\Desktop\Scan echo\EchoScanner\Standalone-Video\charles do bronx.mp4' because it is being used by another process.
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.CreateFile(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.OSFileStreamStrategy..ctor(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.FileStreamHelpers.ChooseStrategyCore(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.File.Create(String path)
+   at EchoScanner.UI.App.ExtractBundledAssets()
+   at EchoScanner.UI.App..ctor()
+   at EchoScanner.UI.App.Main()
+

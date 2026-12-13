@@ -1,0 +1,1 @@
+﻿{"version":1,"exportedAt":1764035507,"processes":[{"name":"svc:DPS","strings":[{"client":"Tz Project Detectado","string":"api.tzproject.com","severity":1},{"client":"Eternity Dps","string":"!!Eternity.exe!2024/02/27:03:16:16!0!","severity":1}]}]}

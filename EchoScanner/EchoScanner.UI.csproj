@@ -1,0 +1,65 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <!-- Using prebuilt binaries since source projects are not present -->
+    <Reference Include="EchoScanner.Core">
+      <HintPath>bin\Release\net8.0-windows\EchoScanner.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="EchoScanner.Detectors">
+      <HintPath>bin\Release\net8.0-windows\EchoScanner.Detectors.dll</HintPath>
+    </Reference>
+    <Reference Include="Acornima">
+      <HintPath>bin\Release\net8.0-windows\Acornima.dll</HintPath>
+    </Reference>
+    <Reference Include="Jint">
+      <HintPath>bin\Release\net8.0-windows\Jint.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>bin\Release\net8.0-windows\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="ICSharpCode.Decompiler">
+      <HintPath>bin\Release\net8.0-windows\ICSharpCode.Decompiler.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="appsettings.json" LogicalName="EchoScanner.Embedded/appsettings.json" />
+    <EmbeddedResource Include="..\..\charles do bronx.mp4" LogicalName="EchoScanner.Embedded/charles do bronx.mp4" />
+    <EmbeddedResource Include="Resources\hollows_hunter.exe" LogicalName="EchoScanner.Embedded/hollows_hunter.exe" />
+    <EmbeddedResource Include="Resources\ThirdPartyNotices-HollowsHunter.txt" LogicalName="EchoScanner.Embedded/ThirdPartyNotices-HollowsHunter.txt" />
+    <EmbeddedResource Include="Customs\**\*" LogicalName="EchoScanner.Embedded/Customs/%(RecursiveDir)%(Filename)%(Extension)" />
+    <EmbeddedResource Include="strings\**\*" LogicalName="EchoScanner.Embedded/strings/%(RecursiveDir)%(Filename)%(Extension)" />
+    <EmbeddedResource Include="yara\**\*" LogicalName="EchoScanner.Embedded/yara/%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="bin\Release\net8.0-windows\EchoScanner.StaticWorker.exe" Link="EchoScanner.StaticWorker.exe" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <None Include="bin\Release\net8.0-windows\EchoScanner.StaticWorker.dll" Link="EchoScanner.StaticWorker.dll" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <None Include="bin\Release\net8.0-windows\EchoScanner.StaticWorker.deps.json" Link="EchoScanner.StaticWorker.deps.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <None Include="bin\Release\net8.0-windows\EchoScanner.StaticWorker.runtimeconfig.json" Link="EchoScanner.StaticWorker.runtimeconfig.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <None Update="appsettings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="ThirdPartyNotices-ILSpy.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="Customs\**\*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="strings\**\*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="yara\**\*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

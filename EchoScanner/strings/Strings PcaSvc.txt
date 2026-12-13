@@ -1,0 +1,1 @@
+﻿{"version":1,"exportedAt":1764035797,"processes":[{"name":"svc:PcaSvc","strings":[{"client":"FiveSharp Cheat","string":"FS Update.exe","severity":2},{"client":"Gosth Private Log Inject In Process Https","string":"131.196.198.0-24.bbhost.com.br","severity":2},{"client":"Eternity Pca 1","string":"Eternity.exe","severity":2}]}]}

@@ -1,0 +1,1 @@
+﻿{"version":1,"exportedAt":1764036140,"processes":[{"name":"svc:appinfo","strings":[{"client":"Tz Project Detectado","string":"TZ.zip","severity":2}]}]}

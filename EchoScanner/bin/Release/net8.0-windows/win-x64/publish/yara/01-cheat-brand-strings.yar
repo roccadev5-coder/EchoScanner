@@ -1,0 +1,70 @@
+rule cheat_brand_strings
+{
+    strings:
+        $a01 = "skript.gg" ascii wide nocase
+        $a02 = "keyauth.win" ascii wide nocase
+        $a03 = "eternitycheats.net" ascii wide nocase
+        $a04 = "hydragg.xyz" ascii wide nocase
+        $a05 = "monesy.dev" ascii wide nocase
+        $a06 = "gosth.gg" ascii wide nocase
+        $a07 = "tzproject.com" ascii wide nocase
+        $a08 = "projectdow.com" ascii wide nocase
+        $a09 = "xerecao.com.br" ascii wide nocase
+        $a10 = "stoppedbypass.com" ascii wide nocase
+        $a11 = "redengine.eu" ascii wide nocase
+        $a12 = "fivem bypass" ascii wide nocase
+        $a13 = "fivem cheat" ascii wide nocase
+        $a14 = "fivem external" ascii wide nocase
+        $a15 = "cheat loader" ascii wide nocase
+        $a16 = "cheatloader" ascii wide nocase
+        $a17 = "manual map" ascii wide nocase
+        $a18 = "manualmap" ascii wide nocase
+        $a19 = "silent aim" ascii wide nocase
+        $a20 = "triggerbot" ascii wide nocase
+        $a21 = "wallhack" ascii wide nocase
+        $a22 = "aimbot" ascii wide nocase
+        $a23 = "norecoil" ascii wide nocase
+        $a24 = "hwid spoofer" ascii wide nocase
+        $a25 = "mixcodes.xyz" ascii wide nocase
+        $a26 = "noiseware.xyz" ascii wide nocase
+        $a27 = "draybypass.com" ascii wide nocase
+        $a28 = "rottenbypass.com" ascii wide nocase
+        $a29 = "fillesbypass.com" ascii wide nocase
+        $a30 = "syncbypass.xyz" ascii wide nocase
+        $a31 = "aoxy.xyz" ascii wide nocase
+        $a32 = "untraceablebypass.com" ascii wide nocase
+        $a33 = "shadowsolutions.xyz" ascii wide nocase
+        $a34 = "legionbypass.com" ascii wide nocase
+        $a35 = "txixbypass.com" ascii wide nocase
+        $a36 = "kaosexternal.com" ascii wide nocase
+        $a37 = "intzbypass.com" ascii wide nocase
+        $a38 = "skullbypass.com" ascii wide nocase
+        $a39 = "z6bypass.com" ascii wide nocase
+        $a40 = "susano.re" ascii wide nocase
+        $a41 = "wexize.com" ascii wide nocase
+        $a42 = "degeoacademy.com" ascii wide nocase
+        $a43 = "felipe-menu.xyz" ascii wide nocase
+        $a44 = "avelinomenu.com.br" ascii wide nocase
+        $a45 = "lairamenu.com.br" ascii wide nocase
+        $a46 = "keyauth.cc" ascii wide nocase
+        $a47 = "stealthbypass.xyz" ascii wide nocase
+        $a48 = "deepbypass.xyz" ascii wide nocase
+        $a49 = "allsafebypass.com" ascii wide nocase
+        $a50 = "nvex bypass" ascii wide nocase
+        $a51 = "clown bypass" ascii wide nocase
+        $a52 = "Mix Codes Bypass" ascii wide nocase
+        $a53 = "noiseware bypass" ascii wide nocase
+        $a54 = "Untraceable Bypass" ascii wide nocase
+        $a55 = "Shadow Solutions" ascii wide nocase
+        $a56 = "Legion Bypass" ascii wide nocase
+        $a57 = "Hydra Cheat" ascii wide nocase
+        $a58 = "Eternity Cheats" ascii wide nocase
+        $a59 = "Kaos External" ascii wide nocase
+        $a60 = "Intz Bypass" ascii wide nocase
+        $a61 = "Skull Bypass" ascii wide nocase
+        $a62 = "Wexize Cheat" ascii wide nocase
+        $a63 = "Avelino Menu" ascii wide nocase
+        $a64 = "SusanoRE" ascii wide nocase
+    condition:
+        uint16(0) == 0x5a4d and 2 of ($a*)
+}

@@ -1,0 +1,1311 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "id": "1ml",
+      "name": "1ML",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "executable",
+          "anyOf": [
+            "1kAlMiG2Kb7.tmp",
+            "Report.wer",
+            "S340p.node",
+            "file_transfer_trace.txt",
+            "remote-state.json",
+            "scope_v4.json"
+          ]
+        },
+        {
+          "name": "extra1",
+          "anyOf": [
+            "CheatEngine.exe",
+            "bypass",
+            "inject"
+          ]
+        },
+        {
+          "name": "extra2",
+          "anyOf": [
+            "crack",
+            "menu",
+            "spoof"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "333",
+      "name": "333",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "path",
+          "anyOf": [
+            "c:/windows/prefetch"
+          ]
+        },
+        {
+          "name": "indicator",
+          "anyOf": [
+            "sysmain"
+          ]
+        },
+        {
+          "name": "extra1",
+          "anyOf": [
+            "CheatEngine.exe",
+            "bypass",
+            "inject"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3am",
+      "name": "3am",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "path",
+          "anyOf": [
+            "/Microsoft/Windows/INetCache/IE",
+            "C:/ProgramData/Microsoft/Windows Defender/Scans/History/Service/DetectionHistory"
+          ]
+        },
+        {
+          "name": "indicator",
+          "anyOf": [
+            "/Scans/History/Service/DetectionHistory"
+          ]
+        },
+        {
+          "name": "extra1",
+          "anyOf": [
+            "CheatEngine.exe",
+            "bypass",
+            "inject"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "444",
+      "name": "444",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "path",
+          "anyOf": [
+            "C:/$Recycle.Bin/"
+          ]
+        },
+        {
+          "name": "extra1",
+          "anyOf": [
+            "CheatEngine.exe",
+            "bypass",
+            "inject"
+          ]
+        },
+        {
+          "name": "extra2",
+          "anyOf": [
+            "crack",
+            "menu",
+            "spoof"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquadelic",
+      "name": "AQUADELIC",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "path",
+          "anyOf": [
+            "C:/ProgramData/Microsoft/Windows/Start Menu/Programs"
+          ]
+        },
+        {
+          "name": "indicator",
+          "anyOf": [
+            "Babaca ta usando [",
+            "Discord",
+            "FiveM",
+            "Spotify"
+          ]
+        },
+        {
+          "name": "extra1",
+          "anyOf": [
+            "CheatEngine.exe",
+            "bypass",
+            "inject"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "autobahn",
+      "name": "AUTOBAHN",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "path",
+          "anyOf": [
+            "C:\\Windows\\System32\\eventvwr.exe",
+            "\\??\\C:\\Program Files\\Electronic Arts\\EA Desktop\\EA Desktop\\EADesktop.exe",
+            "\\??\\C:\\Program Files\\LGHUB\\lghub_agent.exe",
+            "\\??\\C:\\Program Files\\Soundpad\\Soundpad.exe",
+            "\\??\\C:\\Windows\\System32\\LsaIso.exe",
+            "\\??\\C:\\Windows\\System32\\RuntimeBroker.exe",
+            "\\??\\C:\\Windows\\System32\\winver.exe",
+            "\\AppData\\Local\\FiveM",
+            "\\AppData\\Roaming\\Spotify\\Spotify.exe",
+            "\\System32\\audiodg.exe"
+          ]
+        },
+        {
+          "name": "executable",
+          "anyOf": [
+            "EADesktop.exe",
+            "Exitlag.exe",
+            "LsaIso.exe",
+            "MpOAV.pdb",
+            "RuntimeBroker.exe",
+            "Soundpad.exe",
+            "Spotify.exe",
+            "SpotifySetup.exe",
+            "VencordInstaller.exe",
+            "WmiPrvSE.exe",
+            "\\ExitLag.exe",
+            "\\WmiPrvSE.exe",
+            "\\ctfmon.exe",
+            "\\dllhost.exe",
+            "\\dxdiag.exe",
+            "\\ksuser.dll"
+          ]
+        },
+        {
+          "name": "indicator",
+          "anyOf": [
+            "Generic Bypass Method",
+            "Generic Bypass Method in",
+            "\\Downloads",
+            "noiseware.pub",
+            "squareweb"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "backstage",
+      "name": "BACKSTAGE",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "indicator",
+          "anyOf": [
+            "path :"
+          ]
+        },
+        {
+          "name": "extra1",
+          "anyOf": [
+            "CheatEngine.exe",
+            "bypass",
+            "inject"
+          ]
+        },
+        {
+          "name": "extra2",
+          "anyOf": [
+            "crack",
+            "menu",
+            "spoof"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bela-vista",
+      "name": "Bela Vista",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "path",
+          "anyOf": [
+            "\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Startup"
+          ]
+        },
+        {
+          "name": "indicator",
+          "anyOf": [
+            "ShellExecuteExW",
+            "asInvoker' uiAccess"
+          ]
+        },
+        {
+          "name": "extra1",
+          "anyOf": [
+            "CheatEngine.exe",
+            "bypass",
+            "inject"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buttons",
+      "name": "Buttons",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "path",
+          "anyOf": [
+            "C:\\Windows\\Logs\\"
+          ]
+        },
+        {
+          "name": "indicator",
+          "anyOf": [
+            "BOOT\\BOOTX64.EFI",
+            "EFI\\BOOT\\BOOTX64",
+            "\\bootmgrs.efi",
+            "autorun.efi",
+            "boot\\\\\\\\loader.efi",
+            "boot\\\\\\\\mmx64.efi",
+            "check this shit -> @",
+            "efi\\\\\\\\boot\\\\\\\\loader.efi"
+          ]
+        },
+        {
+          "name": "extra1",
+          "anyOf": [
+            "CheatEngine.exe",
+            "bypass",
+            "inject"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cheio-de-praguinha",
+      "name": "CHEIO DE PRAGUINHA",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "path",
+          "anyOf": [
+            "/AppData/Roaming/CitizenFX"
+          ]
+        },
+        {
+          "name": "indicator",
+          "anyOf": [
+            "gta5_settings.xml"
+          ]
+        },
+        {
+          "name": "extra1",
+          "anyOf": [
+            "CheatEngine.exe",
+            "bypass",
+            "inject"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cold",
+      "name": "COLD",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "path",
+          "anyOf": [
+            "0001UEFI:CD/DVD",
+            "C:\\Windows\\Logs\\"
+          ]
+        },
+        {
+          "name": "indicator",
+          "anyOf": [
+            "Boot0001UEFI:"
+          ]
+        },
+        {
+          "name": "extra1",
+          "anyOf": [
+            "CheatEngine.exe",
+            "bypass",
+            "inject"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "colete",
+      "name": "COLETE",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "indicator",
+          "anyOf": [
+            "RUNTIMEBROKER",
+            "boa noite bruno",
+            "prefetch",
+            "sec_change"
+          ]
+        },
+        {
+          "name": "extra1",
+          "anyOf": [
+            "CheatEngine.exe",
+            "bypass",
+            "inject"
+          ]
+        },
+        {
+          "name": "extra2",
+          "anyOf": [
+            "crack",
+            "menu",
+            "spoof"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deluxe",
+      "name": "Deluxe",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "indicator",
+          "anyOf": [
+            "Deluxe [[",
+            "file is",
+            "file v3 is"
+          ]
+        },
+        {
+          "name": "extra1",
+          "anyOf": [
+            "CheatEngine.exe",
+            "bypass",
+            "inject"
+          ]
+        },
+        {
+          "name": "extra2",
+          "anyOf": [
+            "crack",
+            "menu",
+            "spoof"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detecting-bad-cheatings",
+      "name": "Detecting Bad Cheatings",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "path",
+          "anyOf": [
+            "Users\\shimaolin"
+          ]
+        },
+        {
+          "name": "executable",
+          "anyOf": [
+            "1VERSION.dll",
+            "@D3DCOMPILER_43.dll",
+            "CFGMGR32.dll",
+            "ClrLoader.dll",
+            "D3DCOMPILER_43.dll",
+            "DWCHEATS.pdb",
+            "Embedded.Guna.UI2.dll",
+            "GTAProcess.exe",
+            "MSCOREE.DLL",
+            "MSVCP140.dll",
+            "Normaliz.dll",
+            "VCRUNTIME140.dll",
+            "VCRUNTIME140_1.dll",
+            "XINPUT1_3.dll",
+            "atidxx64.dll",
+            "bcrypt.dll"
+          ]
+        },
+        {
+          "name": "network",
+          "anyOf": [
+            ".ecma-international.org",
+            "ANTICHEATEXPERT.COM",
+            "Malaia.cc Cheat",
+            "Wellbia.com",
+            "anticheat@emaclab.com",
+            "chcp.com",
+            "cloud.bluestacks.com",
+            "mode.com",
+            "tiktokv.com",
+            "tree.com"
+          ]
+        },
+        {
+          "name": "indicator",
+          "anyOf": [
+            "96~Rich",
+            "@MXRCY",
+            "ACESafe",
+            "Activision Publishing Inc",
+            "Adobe Fireworks CS6",
+            "B.idata",
+            "BCryptGenRandom",
+            "BattlEye",
+            "Bluelake by Conrado",
+            "CF_US AUTO PATCHER",
+            "CODE\\Game\\ProjectLoader\\",
+            "COGNOSPHERE PTE",
+            "Cfx.re Server (FX",
+            "Contatar Jean",
+            "CreateProcess",
+            "DLL Injector"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detecting-generic-cheats",
+      "name": "Detecting Generic Cheats",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "path",
+          "anyOf": [
+            "\\appdata\\local\\fontcache\\",
+            "\\windows\\caches\\",
+            "windows\\registration\\"
+          ]
+        },
+        {
+          "name": "executable",
+          "anyOf": [
+            "*_GTAProcess.exe",
+            "1VERSION.dll",
+            "@D3DCOMPILER_43.dll",
+            "CFGMGR32.dll",
+            "ClrLoader.dll",
+            "D3DCOMPILER_43.dll",
+            "DWCHEATS.pdb",
+            "Detecting Generic Cheats.dll",
+            "Embedded.Guna.UI2.dll",
+            "GTAProcess.exe",
+            "MSCOREE.DLL",
+            "MSVCP140.dll",
+            "Normaliz.dll",
+            "VCRUNTIME140.dll",
+            "VCRUNTIME140_1.dll",
+            "XINPUT1_3.dll"
+          ]
+        },
+        {
+          "name": "network",
+          "anyOf": [
+            "ANTICHEATEXPERT.COM",
+            "Wellbia.com",
+            "anticheat@emaclab.com",
+            "cloud.bluestacks.com",
+            "tiktokv.com"
+          ]
+        },
+        {
+          "name": "indicator",
+          "anyOf": [
+            "011 Roleplay",
+            "021 ROLEPLAY",
+            "@MXRCY",
+            "ACESafe",
+            "ALTO ASTRAL",
+            "Alexandria Roleplay",
+            "America Reborn",
+            "B.idata",
+            "BAHAMAS OFC",
+            "BAHAMAS ROLEPLAY",
+            "BAIXADA RJ",
+            "BCryptGenRandom",
+            "BERLIM ROLEPLAY",
+            "BRASIL ROLEPLAY",
+            "Baixada Paulista",
+            "BattlEye"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detection-codes",
+      "name": "Detection Codes",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "indicator",
+          "anyOf": [
+            "generic self destruct",
+            "rename_a",
+            "rename_b"
+          ]
+        },
+        {
+          "name": "extra1",
+          "anyOf": [
+            "CheatEngine.exe",
+            "bypass",
+            "inject"
+          ]
+        },
+        {
+          "name": "extra2",
+          "anyOf": [
+            "crack",
+            "menu",
+            "spoof"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "etiqueta",
+      "name": "ETIQUETA",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "path",
+          "anyOf": [
+            "C:\\Program Files (x86)\\Steam\\dumps",
+            "D:\\Program Files (x86)\\Steam\\dumps",
+            "D:\\Steam\\dumps"
+          ]
+        },
+        {
+          "name": "executable",
+          "anyOf": [
+            "DWrite.pdb",
+            "vcruntime140.amd64.pdb",
+            "winsta.pdb"
+          ]
+        },
+        {
+          "name": "indicator",
+          "anyOf": [
+            "file.garden"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "excuses-detection",
+      "name": "Excuses Detection",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "path",
+          "anyOf": [
+            "C:\\ProgramData\\Microsoft\\Windows\\WER\\ReportArchive"
+          ]
+        },
+        {
+          "name": "executable",
+          "anyOf": [
+            "bloodstrike.exe",
+            "darksoulsiii.exe",
+            "deceit.exe",
+            "dxcore.dll",
+            "eldenring.exe",
+            "farcry4.exe",
+            "fifa14.exe",
+            "nsunsc.exe",
+            "nvcontainer.exe",
+            "pointblank.exe",
+            "rerev2.exe",
+            "rocketleague.exe",
+            "tlou-i-l.exe",
+            "tlou-i.exe",
+            "witcher3.exe",
+            "xinput1_4.dll"
+          ]
+        },
+        {
+          "name": "indicator",
+          "anyOf": [
+            "Critical_",
+            "Excuses Detection [[",
+            "NonCritical_",
+            "batmanorigins.ex",
+            "batmanoriginsonl",
+            "blacksquadgame.e",
+            "blitz-csgo-exter",
+            "deltaforceclient",
+            "dyinglightgame.e",
+            "facelit",
+            "lego dc super-vi",
+            "palworld-win64-s",
+            "pathofexilesteam",
+            "pyMeow.pyd",
+            "ue4-shootergame"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ffm",
+      "name": "FFM",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "executable",
+          "anyOf": [
+            "1VERSION.dll",
+            "@D3DCOMPILER_43.dll",
+            "CFGMGR32.dll",
+            "ClrLoader.dll",
+            "D3DCOMPILER_43.dll",
+            "DWCHEATS.pdb",
+            "Embedded.Guna.UI2.dll",
+            "GTAProcess.exe",
+            "MSCOREE.DLL",
+            "MSVCP140.dll",
+            "Normaliz.dll",
+            "VCRUNTIME140.dll",
+            "VCRUNTIME140_1.dll",
+            "XINPUT1_3.dll",
+            "bcrypt.dll",
+            "bypass.pdb"
+          ]
+        },
+        {
+          "name": "network",
+          "anyOf": [
+            "ANTICHEATEXPERT.COM",
+            "Wellbia.com",
+            "anticheat@emaclab.com",
+            "cloud.bluestacks.com",
+            "tiktokv.com"
+          ]
+        },
+        {
+          "name": "indicator",
+          "anyOf": [
+            "@MXRCY",
+            "ACESafe",
+            "B.idata",
+            "BCryptGenRandom",
+            "BattlEye",
+            "Bluelake by Conrado",
+            "CODE\\Game\\ProjectLoader\\",
+            "COGNOSPHERE PTE",
+            "CreateProcess",
+            "DLL Injector",
+            "Direct3DCreate9",
+            "ExitProcess",
+            "ExtremeInjector",
+            "GetModuleHandleA",
+            "GetProcAddress",
+            "HITPAW CO"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "field-trip",
+      "name": "FIELD TRIP",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "indicator",
+          "anyOf": [
+            "DISABLED",
+            "RUNNING",
+            "RpCss",
+            "STOPPED",
+            "pcasvc",
+            "sysmain",
+            "wersvc",
+            "wsearch"
+          ]
+        },
+        {
+          "name": "extra1",
+          "anyOf": [
+            "CheatEngine.exe",
+            "bypass",
+            "inject"
+          ]
+        },
+        {
+          "name": "extra2",
+          "anyOf": [
+            "crack",
+            "menu",
+            "spoof"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion-killa",
+      "name": "Fashion Killa",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "path",
+          "anyOf": [
+            "C:/Program Files",
+            "C:/Program Files (x86)",
+            "C:/Windows/ServiceProfiles/NetworkService",
+            "C:/Windows/SysWOW64",
+            "C:/Windows/System32",
+            "C:/Windows/Temp/",
+            "C:/Windows/apppatch",
+            "D:/obs-studio",
+            "Users\\shimaolin",
+            "\\AppData\\"
+          ]
+        },
+        {
+          "name": "executable",
+          "anyOf": [
+            "1VERSION.dll",
+            "@D3DCOMPILER_43.dll",
+            "CFGMGR32.dll",
+            "ClrLoader.dll",
+            "D3DCOMPILER_43.dll",
+            "DWCHEATS.pdb",
+            "Embedded.Guna.UI2.dll",
+            "GTAProcess.exe",
+            "MSCOREE.DLL",
+            "MSVCP140.dll",
+            "Normaliz.dll",
+            "VCRUNTIME140.dll",
+            "VCRUNTIME140_1.dll",
+            "XINPUT1_3.dll",
+            "bcrypt.dll",
+            "bypass.pdb"
+          ]
+        },
+        {
+          "name": "network",
+          "anyOf": [
+            ".ecma-international.org",
+            "ANTICHEATEXPERT.COM",
+            "Wellbia.com",
+            "anticheat@emaclab.com",
+            "cloud.bluestacks.com",
+            "github.com/spotify/save-to-spotify",
+            "tiktokv.com"
+          ]
+        },
+        {
+          "name": "indicator",
+          "anyOf": [
+            "96~Rich",
+            "@MXRCY",
+            "ACESafe",
+            "Activision Publishing Inc",
+            "Adobe Fireworks CS6",
+            "B.idata",
+            "BCryptGenRandom",
+            "BattlEye",
+            "Bluelake by Conrado",
+            "CF_US AUTO PATCHER",
+            "CODE\\Game\\ProjectLoader\\",
+            "COGNOSPHERE PTE",
+            "Cache_Data",
+            "Cfx.re Server (FX",
+            "CreateProcess",
+            "CrossFire BR"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fcking-generic-cheats",
+      "name": "Fcking Generic Cheats",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "path",
+          "anyOf": [
+            "C:/Windows/Prefetch"
+          ]
+        },
+        {
+          "name": "executable",
+          "anyOf": [
+            "3dsmax.exe",
+            "arma3_x64.exe",
+            "blackshot.exe",
+            "blacksquadgame.exe",
+            "crossfire.exe",
+            "darksiders2.exe",
+            "darksoulsiii.exe",
+            "dayz_x64.exe",
+            "dxsetup.exe",
+            "facelift_x64.exe",
+            "farcry3_d3d11.exe",
+            "farcry4.exe",
+            "fcadefbneo.exe",
+            "fifa14.exe",
+            "grandchase.exe",
+            "infestationlauncher.exe"
+          ]
+        },
+        {
+          "name": "indicator",
+          "anyOf": [
+            "fivem"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finfinfin",
+      "name": "Finfinfin",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "path",
+          "anyOf": [
+            "C:/Windows/Prefetch",
+            "Users\\shimaolin",
+            "\\systemtemp",
+            "file deleted or not found: C:\\",
+            "temp\\.opera"
+          ]
+        },
+        {
+          "name": "executable",
+          "anyOf": [
+            "1VERSION.dll",
+            "@D3DCOMPILER_43.dll",
+            "CFGMGR32.dll",
+            "ClrLoader.dll",
+            "D3DCOMPILER_43.dll",
+            "DWCHEATS.pdb",
+            "Embedded.Guna.UI2.dll",
+            "GTAProcess.exe",
+            "MSCOREE.DLL",
+            "MSVCP140.dll",
+            "Normaliz.dll",
+            "VCRUNTIME140.dll",
+            "VCRUNTIME140_1.dll",
+            "XINPUT1_3.dll",
+            "bcrypt.dll",
+            "bypass.pdb"
+          ]
+        },
+        {
+          "name": "network",
+          "anyOf": [
+            ".ecma-international.org",
+            "ANTICHEATEXPERT.COM",
+            "Wellbia.com",
+            "anticheat@emaclab.com",
+            "cloud.bluestacks.com",
+            "tiktokv.com"
+          ]
+        },
+        {
+          "name": "indicator",
+          "anyOf": [
+            "96~Rich",
+            "@Aanthropic-versio",
+            "@MXRCY",
+            "ACESafe",
+            "Activision Publishing Inc",
+            "Adobe Fireworks CS6",
+            "B.idata",
+            "BCryptGenRandom",
+            "BattlEye",
+            "Bluelake by Conrado",
+            "CF_US AUTO PATCHER",
+            "CODE\\Game\\ProjectLoader\\",
+            "COGNOSPHERE PTE",
+            "Cfx.re Server (FX",
+            "CreateProcess",
+            "DLL Injector"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "generic-bypass-methods",
+      "name": "Generic Bypass Methods",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "path",
+          "anyOf": [
+            "/AppData/Local/Temp",
+            "C:/Program Files (x86)/Windows Photo Viewer/pt-BR",
+            "C:/Program Files/WindowsPowerShell/Modules/PSReadline/2.0.0/Microsoft.PowerShell.PSReadline.dll",
+            "c:/medal/",
+            "c:/program files (x86)/microsoft/edge/application/",
+            "c:/program files (x86)/microsoft/edgecore/",
+            "c:/program files (x86)/videolan/vlc/",
+            "c:/program files/google/chrome/application/",
+            "c:/program files/temp/",
+            "c:/windows/system32/wbem/",
+            "winsxs/temp"
+          ]
+        },
+        {
+          "name": "executable",
+          "anyOf": [
+            "1394ohci.sys",
+            "360antihacker.sys",
+            "360antihacker64.sys",
+            "360antihacker64_win10.sys",
+            "360antihacker_win10.sys",
+            "360avflt.sys",
+            "360avflt64.sys",
+            "360avflt64_old.sys",
+            "360avflt64_win10.sys",
+            "360avflt_old.sys",
+            "360avflt_win10.sys",
+            "360camera.sys",
+            "360camera64.sys",
+            "360camera64_win10.sys",
+            "360camera_win10.sys",
+            "360disproc.sys"
+          ]
+        },
+        {
+          "name": "indicator",
+          "anyOf": [
+            "---- DEBUG LOG SYS ----",
+            "Deleted RPF Found",
+            "Detected File at Project Cheats",
+            "Found the Generic Exploit in Temp",
+            "Full path at Archive",
+            "Generic Cheat Detected in Instance [[!!]]",
+            "Generic Cheat Traces in Instance",
+            "Path at Suspected file:",
+            "Stopped Bypass Detected pt-BR cleaned.",
+            "created",
+            "detected at",
+            "imgui.ini",
+            "imgui_config",
+            "p5m_free.ini",
+            "p5m_location.ini",
+            "rename_a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "godly",
+      "name": "Godly",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "path",
+          "anyOf": [
+            "C:\\Windows\\Prefetch"
+          ]
+        },
+        {
+          "name": "executable",
+          "anyOf": [
+            "chrome.exe",
+            "discord.exe",
+            "discordcanary.exe",
+            "msedge.exe",
+            "spotify.exe",
+            "steam.exe"
+          ]
+        },
+        {
+          "name": "indicator",
+          "anyOf": [
+            "RUNNING",
+            "brave,exe",
+            "suck me loser",
+            "sysmain"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hate-bein-sober",
+      "name": "Hate Bein Sober",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "path",
+          "anyOf": [
+            "C:/Windows/Prefetch"
+          ]
+        },
+        {
+          "name": "executable",
+          "anyOf": [
+            "applicationframehost.exe",
+            "audiodg.exe",
+            "camerasettingsuihost.exe",
+            "certreq.exe",
+            "certutil.exe",
+            "changepk.exe",
+            "cleanmgr.exe",
+            "colorcpl.exe",
+            "compattelrunner.exe",
+            "comppkgsrv.exe",
+            "ctfmon.exe",
+            "d3dcompiler_43.dll",
+            "d3dcompiler_47.dll",
+            "defrag.exe",
+            "deviceproperties.exe",
+            "dllhost.exe"
+          ]
+        },
+        {
+          "name": "indicator",
+          "anyOf": [
+            "Injection using",
+            "dKLCkLal;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hell-detection",
+      "name": "Hell Detection",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "path",
+          "anyOf": [
+            "C:/Windows/Prefetch"
+          ]
+        },
+        {
+          "name": "executable",
+          "anyOf": [
+            "Hell Detection.exe",
+            "anydesk.exe",
+            "brave.exe",
+            "calc.exe",
+            "chrome.exe",
+            "chrome_proxy.exe",
+            "cleanmgr.exe",
+            "d3dcompiler_43.dll",
+            "devicecensus.exe",
+            "dvdplay.exe",
+            "dxdiag.exe",
+            "eventvwr.exe",
+            "firefox.exe",
+            "ielowutil.exe",
+            "iexplore.exe",
+            "iexplorer.exe"
+          ]
+        },
+        {
+          "name": "indicator",
+          "anyOf": [
+            "GxJFp5F"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jacobs-ladder",
+      "name": "Jacobs Ladder",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "path",
+          "anyOf": [
+            "C:/Windows/System32/Speech",
+            "C:/Windows/System32/pt-BR",
+            "C:/Windows/System32/spool",
+            "C:/Windows/System32/wbem",
+            "C:\\Windows\\System32\\config\\systemprofile\\AppData\\Local"
+          ]
+        },
+        {
+          "name": "executable",
+          "anyOf": [
+            "VCRUNTIME140.dll"
+          ]
+        },
+        {
+          "name": "indicator",
+          "anyOf": [
+            "Aimbot",
+            "Babaca ta usando [",
+            "iimgui_impl_dx11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kryd",
+      "name": "KRYD",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "path",
+          "anyOf": [
+            "0001UEFI:CD/DVD",
+            "C:\\Windows\\Logs\\"
+          ]
+        },
+        {
+          "name": "indicator",
+          "anyOf": [
+            "Boot0001UEFI:"
+          ]
+        },
+        {
+          "name": "extra1",
+          "anyOf": [
+            "CheatEngine.exe",
+            "bypass",
+            "inject"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legacy",
+      "name": "LEGACY",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "path",
+          "anyOf": [
+            "/AppData/Local"
+          ]
+        },
+        {
+          "name": "indicator",
+          "anyOf": [
+            "fivemremote"
+          ]
+        },
+        {
+          "name": "extra1",
+          "anyOf": [
+            "CheatEngine.exe",
+            "bypass",
+            "inject"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "migos",
+      "name": "MIGOS",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "indicator",
+          "anyOf": [
+            "Modified FiveM Version",
+            "Severe",
+            "Unknown",
+            "Warning",
+            "Whitelist",
+            "ogBe4|$K[AVa/P|j",
+            "{{CURRENT_USER_FOLDER}}"
+          ]
+        },
+        {
+          "name": "extra1",
+          "anyOf": [
+            "CheatEngine.exe",
+            "bypass",
+            "inject"
+          ]
+        },
+        {
+          "name": "extra2",
+          "anyOf": [
+            "crack",
+            "menu",
+            "spoof"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nice-for-what",
+      "name": "Nice For What",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {
+          "name": "path",
+          "anyOf": [
+            "C:/Windows/System32/Tasks/"
+          ]
+        },
+        {
+          "name": "executable",
+          "anyOf": [
+            "Sysmon.exe",
+            "chrome.exe"
+          ]
+        },
+        {
+          "name": "indicator",
+          "anyOf": [
+            "<Arguments>",
+            "<Priority>7",
+            "DaysInterval",
+            "HighestAvailable",
+            "UseUnifiedSchedulingEngine>true",
+            "hpatchmonTask",
+            "pushtoinstall"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "id": "gameplay-aim-visual-weapon",
+      "name": "Targeting, player visualization and weapon modification indicators",
+      "scope": "game-module",
+      "maxDistanceBytes": 8192,
+      "groups": [
+        {"name":"targeting","anyOf":["aimbot","silentaim","silent aim","triggerbot","ragebot"]},
+        {"name":"player-visualization","anyOf":["playeresp","player esp","skeletonesp","skeleton esp","boxesp","box esp","wallhack"]},
+        {"name":"weapon-modification","anyOf":["norecoil","no recoil","nospread","no spread","magicbullet","magic bullet"]}
+      ]
+    },
+    {
+      "id": "external-game-memory-targeting",
+      "name": "Game-targeted memory reader with automated targeting indicators",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {"name":"game-target","anyOf":["FiveM","GTA5.exe","cs2.exe","VALORANT-Win64-Shipping.exe","r5apex.exe","RustClient.exe","FortniteClient-Win64-Shipping.exe"]},
+        {"name":"memory-read","anyOf":["ReadProcessMemory","NtReadVirtualMemory"]},
+        {"name":"automated-targeting","anyOf":["aimbot","silentaim","silent aim","triggerbot"]}
+      ]
+    },
+    {
+      "id": "gameplay-weapon-movement-cluster",
+      "name": "Multiple weapon and movement modification indicators",
+      "scope": "game-module",
+      "maxDistanceBytes": 8192,
+      "groups": [
+        {"name":"recoil","anyOf":["norecoil","no recoil","recoil control system"]},
+        {"name":"spread","anyOf":["nospread","no spread","spread removal"]},
+        {"name":"movement","anyOf":["speedhack","speed hack","flyhack","fly hack","teleport hack"]}
+      ]
+    },
+    {
+      "id": "game-targeted-remote-write-execute",
+      "name": "Game-targeted allocation, memory writing and remote execution APIs",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {"name":"game-target","anyOf":["FiveM","GTA5.exe","cs2.exe","VALORANT-Win64-Shipping.exe","r5apex.exe","RustClient.exe","FortniteClient-Win64-Shipping.exe"]},
+        {"name":"remote-allocation","anyOf":["VirtualAllocEx","NtAllocateVirtualMemory"]},
+        {"name":"remote-write","anyOf":["WriteProcessMemory","NtWriteVirtualMemory"]},
+        {"name":"remote-thread","anyOf":["CreateRemoteThread","NtCreateThreadEx","RtlCreateUserThread"]}
+      ]
+    },
+    {
+      "id": "game-script-targeting-visualization",
+      "name": "Script execution with targeting and player visualization indicators",
+      "scope": "game-module",
+      "maxDistanceBytes": 8192,
+      "groups": [
+        {"name":"script-runtime","anyOf":["lua_pcall","lua_pcallk","luaL_loadbuffer","luaL_loadbufferx"]},
+        {"name":"automated-targeting","anyOf":["silentaim","silent aim","triggerbot","aimbot"]},
+        {"name":"player-visualization","anyOf":["skeletonesp","skeleton esp","playeresp","player esp","wallhack"]}
+      ]
+    },
+    {
+      "id": "game-targeted-memory-weapon-write",
+      "name": "Game-targeted memory writer with weapon modification indicators",
+      "scope": "untrusted-process",
+      "maxDistanceBytes": 16384,
+      "groups": [
+        {"name":"game-target","anyOf":["FiveM","GTA5.exe","cs2.exe","VALORANT-Win64-Shipping.exe","r5apex.exe","RustClient.exe","FortniteClient-Win64-Shipping.exe"]},
+        {"name":"memory-write","anyOf":["WriteProcessMemory","NtWriteVirtualMemory"]},
+        {"name":"weapon-modification","anyOf":["norecoil","no recoil","nospread","no spread","magicbullet","magic bullet"]}
+      ]
+    }
+  ]
+}

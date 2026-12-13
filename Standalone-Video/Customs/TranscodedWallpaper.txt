@@ -1,0 +1,8 @@
+function runCustomDetection() {
+    const path = `${currentUserFolder}/AppData/Roaming/Microsoft/Windows/Themes/TranscodedWallpaper`;
+    const created = Number(createdAt(path));
+    if (!Number.isFinite(created) || created <= 0) return;
+    log(`Source: ${path}; filesystem creation timestamp ${created}. This is an artifact timestamp, not proof of a user action.`);
+    result(`Wallpaper cache artifact creation: ${new Date(created * 1000).toISOString()}`, info);
+}
+runCustomDetection();
