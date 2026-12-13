@@ -8,31 +8,38 @@
       Loaded="View_Loaded" Unloaded="View_Unloaded">
     <Grid Width="510" Height="273" Background="#090909" ClipToBounds="True">
         <Grid.RowDefinitions><RowDefinition Height="31"/><RowDefinition Height="143"/><RowDefinition Height="31"/><RowDefinition Height="43"/><RowDefinition Height="25"/></Grid.RowDefinitions>
-        <Grid Margin="20,0">
-            <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
-                <Ellipse Width="6" Height="6" Fill="#B5B5BA" Margin="0,0,8,0"/>
-                <TextBlock Text="SKULL // AC SCANNER" Foreground="#D2D2D5" FontSize="9" FontWeight="SemiBold"/>
-            </StackPanel>
-            <Border HorizontalAlignment="Right" VerticalAlignment="Center" BorderBrush="#3A3A3E" BorderThickness="1" CornerRadius="8" Padding="7,3">
-                <TextBlock Text="LIVE REVIEW" Foreground="#A4A4A8" FontSize="8" FontWeight="SemiBold"/>
-            </Border>
-        </Grid>
+
+        <!-- Cabeçalho limpo: sem textos, sem badges. -->
         <Border Grid.Row="0" Height="1" Background="#242427" VerticalAlignment="Bottom" Margin="18,0"/>
+
+        <!-- Lupa sobre fundo binário (gira junto). -->
         <Canvas x:Name="MagnifierScene" Grid.Row="1" ClipToBounds="True" IsHitTestVisible="False">
             <Grid Width="510" Height="143">
-                <Ellipse Width="92" Height="92" Stroke="#2B2B2F" StrokeThickness="1" HorizontalAlignment="Center" VerticalAlignment="Center"/>
-                <Ellipse Width="64" Height="64" Stroke="#414146" StrokeThickness="1" HorizontalAlignment="Center" VerticalAlignment="Center"/>
-                <Ellipse Width="36" Height="36" Stroke="#2C2C30" StrokeThickness="1" HorizontalAlignment="Center" VerticalAlignment="Center"/>
-                <Path Data="M0,0 L43,43" Stroke="#A7A7AC" StrokeThickness="5" StrokeStartLineCap="Round" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="34,39,0,0"/>
-                <Ellipse Width="10" Height="10" Fill="#BFC0C3" HorizontalAlignment="Center" VerticalAlignment="Center">
-                    <Ellipse.RenderTransform><TranslateTransform x:Name="MagnifierPosition" X="248" Y="67"/></Ellipse.RenderTransform>
-                </Ellipse>
+                <TextBlock FontFamily="Consolas" FontSize="9" LineHeight="13" Foreground="#33423A"
+                           TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"
+                           Text="01010011 01001011 01010101 01001100 01001100 00100000 00101111 00101111 00100000 01000001 01000011&#x0a;01010011 01000011 01000001 01001110 01001110 01000101 01010010&#x0a;01000001 01101110 01100001 01101100 01101111 01110011 01101001 01110011&#x0a;01010011 01100011 01100001 01101110 00100000 01000001 01000011&#x0a;01010011 01100101 01110011 01110011 01101001 01101111 01101110&#x0a;01000001 01000011 01000011 01100101 01110011 01110011"/>
+                <Grid Width="120" Height="120" HorizontalAlignment="Center" VerticalAlignment="Center"
+                      RenderTransformOrigin="0.5,0.5">
+                    <Grid.RenderTransform><RotateTransform x:Name="MagnifierSpin"/></Grid.RenderTransform>
+                    <Ellipse Width="92" Height="92" Stroke="#2B2B2F" StrokeThickness="1" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Ellipse Width="64" Height="64" Stroke="#414146" StrokeThickness="1" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Ellipse Width="36" Height="36" Stroke="#2C2C30" StrokeThickness="1" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Path Data="M0,0 L43,43" Stroke="#A7A7AC" StrokeThickness="5" StrokeStartLineCap="Round" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="34,39,0,0"/>
+                    <Ellipse Width="10" Height="10" Fill="#BFC0C3" HorizontalAlignment="Center" VerticalAlignment="Center">
+                        <Ellipse.RenderTransform><TranslateTransform x:Name="MagnifierPosition" X="248" Y="67"/></Ellipse.RenderTransform>
+                    </Ellipse>
+                </Grid>
             </Grid>
         </Canvas>
+
+        <!-- Engrenagens caindo e girando. -->
         <Canvas x:Name="GearScene" Grid.Row="1" ClipToBounds="True" IsHitTestVisible="False" Visibility="Collapsed"/>
+
+        <!-- Cena de análise (mantida para compatibilidade). -->
         <Canvas x:Name="AnalysisScene" Grid.Row="1" ClipToBounds="True" IsHitTestVisible="False" Visibility="Collapsed">
             <Canvas x:Name="AnalysisTrack"><Canvas.RenderTransform><TranslateTransform x:Name="AnalysisPosition"/></Canvas.RenderTransform></Canvas>
         </Canvas>
+
         <TextBlock x:Name="StatusMessage" Grid.Row="2" Text="Forensic scan in progress" Foreground="#D8D8DB" FontSize="12" TextAlignment="Center" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" Margin="35,0"/>
         <TextBlock x:Name="CategoryText" Grid.Row="2" FontSize="9" Foreground="#99999E" Height="14" TextAlignment="Center" TextTrimming="CharacterEllipsis" Visibility="Collapsed"/>
         <Grid Grid.Row="3" Width="430" Height="24" HorizontalAlignment="Center" VerticalAlignment="Center">

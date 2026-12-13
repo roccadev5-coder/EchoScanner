@@ -29,30 +29,18 @@ if (value_2 <= value_3 && v !== null && v > start_time_2) {
 if (journalResult.length < 90000) {
   log("USN journal com poucos registros (possivel limpeza)", severe);
 }
-let serviceInfoResult = serviceInfo("wsearch");
-if (serviceInfoResult.pid) {
-  const jyIflg = processInfo(serviceInfoResult.pid),
-    value_4 = timeResult - jyIflg.start_time;
-  if (value - value_4 > 900) {
-    log("Critical Process Restarted", severe);
+const monitoredServices = [
+  ["wsearch", "Windows Search"],
+  ["sysmain", "SysMain/Prefetch"],
+  ["dps", "Diagnostic Policy Service"],
+  ["pcasvc", "Program Compatibility Assistant"],
+  ["eventlog", "Windows Event Log"]
+];
+for (let i = 0; i < monitoredServices.length; i++) {
+  const info = serviceInfo(monitoredServices[i][0]);
+  if (!info) continue;
+  if (info.start_type === "DISABLED" || (info.start_type === "AUTO" && info.state === "STOPPED")) {
+    const level = monitoredServices[i][0] === "eventlog" ? severe : warning;
+    log("Forensic service stopped/disabled: " + monitoredServices[i][1] + " (" + info.state + ", " + info.start_type + ")", level);
   }
-}
-if (serviceInfoResult.start_type === "DISABLED" || serviceInfoResult.state === "STOPPED") {
-  log("Important Process Stalled [A]", severe);
-}
-let serviceInfoResult_2 = serviceInfo("wersvc"),
-  serviceInfoResult_3 = serviceInfo("sysmain"),
-  serviceInfoResult_4 = serviceInfo("dps"),
-  serviceInfoResult_5 = serviceInfo("pcasvc");
-if (serviceInfoResult_2.pid) {
-  processInfo(serviceInfoResult_2.pid);
-}
-const v_2 = serviceInfoResult_3.state === "STOPPED" || serviceInfoResult_3.start_type === "DISABLED" || serviceInfoResult_4.state === "STOPPED" || serviceInfoResult_4.start_type === "DISABLED";
-serviceInfoResult_5.state === "STOPPED" || serviceInfoResult_5.start_type === "DISABLED";
-if (serviceInfoResult_2.start_type === "DISABLED" && !v_2) {
-  log("Servico de eventos do Windows desabilitado", severe);
-}
-let serviceInfoResult_6 = serviceInfo("tpm");
-if (serviceInfoResult_6.state !== "RUNNING") {
-  log("Servico TPM nao esta em execucao", severe);
 }

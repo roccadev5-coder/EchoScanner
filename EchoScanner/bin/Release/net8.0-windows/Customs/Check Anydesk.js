@@ -19,7 +19,7 @@ function findAnyDesk() {
     }
 
     if (found) {
-        result("AnyDesk is installed", good);
+        result("AnyDesk installed or previously executed; review context", warning);
     } else {
         log("AnyDesk was not found");
     }

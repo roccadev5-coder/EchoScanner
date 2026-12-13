@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\victo\\OneDrive\\Desktop\\Scan echo\\EchoScanner\\EchoScanner\\EchoScanner.UI.csproj": {}
+    "C:\\Users\\victo\\OneDrive\\Desktop\\scanner\\EchoScanner\\EchoScanner\\EchoScanner.UI.csproj": {}
   },
   "projects": {
-    "C:\\Users\\victo\\OneDrive\\Desktop\\Scan echo\\EchoScanner\\EchoScanner\\EchoScanner.UI.csproj": {
+    "C:\\Users\\victo\\OneDrive\\Desktop\\scanner\\EchoScanner\\EchoScanner\\EchoScanner.UI.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\victo\\OneDrive\\Desktop\\Scan echo\\EchoScanner\\EchoScanner\\EchoScanner.UI.csproj",
+        "projectUniqueName": "C:\\Users\\victo\\OneDrive\\Desktop\\scanner\\EchoScanner\\EchoScanner\\EchoScanner.UI.csproj",
         "projectName": "EchoScanner.UI",
-        "projectPath": "C:\\Users\\victo\\OneDrive\\Desktop\\Scan echo\\EchoScanner\\EchoScanner\\EchoScanner.UI.csproj",
+        "projectPath": "C:\\Users\\victo\\OneDrive\\Desktop\\scanner\\EchoScanner\\EchoScanner\\EchoScanner.UI.csproj",
         "packagesPath": "C:\\Users\\victo\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\victo\\OneDrive\\Desktop\\Scan echo\\EchoScanner\\EchoScanner\\obj\\",
+        "outputPath": "C:\\Users\\victo\\OneDrive\\Desktop\\scanner\\EchoScanner\\EchoScanner\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\victo\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -42,14 +42,6 @@
       "frameworks": {
         "net8.0-windows7.0": {
           "targetAlias": "net8.0-windows",
-          "dependencies": {
-            "Microsoft.NET.ILLink.Tasks": {
-              "suppressParent": "All",
-              "target": "Package",
-              "version": "[8.0.34, )",
-              "autoReferenced": true
-            }
-          },
           "imports": [
             "net461",
             "net462",
@@ -61,20 +53,6 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "downloadDependencies": [
-            {
-              "name": "Microsoft.AspNetCore.App.Runtime.win-x64",
-              "version": "[8.0.34, 8.0.34]"
-            },
-            {
-              "name": "Microsoft.NETCore.App.Runtime.win-x64",
-              "version": "[8.0.34, 8.0.34]"
-            },
-            {
-              "name": "Microsoft.WindowsDesktop.App.Runtime.win-x64",
-              "version": "[8.0.34, 8.0.34]"
-            }
-          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
@@ -83,12 +61,7 @@
               "privateAssets": "none"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Users\\victo\\AppData\\Local\\Temp\\echo-dotnet-sdk\\sdk\\8.0.428/PortableRuntimeIdentifierGraph.json"
-        }
-      },
-      "runtimes": {
-        "win-x64": {
-          "#import": []
+          "runtimeIdentifierGraphPath": "C:\\Users\\victo\\OneDrive\\Desktop\\scanner\\.dotnet\\sdk\\8.0.428/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

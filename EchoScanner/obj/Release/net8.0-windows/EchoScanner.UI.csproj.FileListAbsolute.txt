@@ -417,3 +417,349 @@ C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-window
 C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\echo-strings-a.json
 C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\echo-strings-b.json
 C:\Users\tcp\Desktop\Scan echo\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\echo-strings-original.json.disabled
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\appsettings.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\011_CheckUefiSecureBootMismatch_OpenSavePidlMRU_2868585f.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\012_Trash-Method-Bypass-NDS_c02014cf.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\013_SysMain-prefetch-stale_97f6f253.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\014_TPM_WBCL_CurrentBoot_Logger_Detections_813ad375.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\015_prefetch-gdi32full-integrity_a806d0fb.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\016_USN-journal-320-328_375f356a.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\017_USN-journal-IOCs_87acc6ef.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\018_WER-d3dx-xinput-pyMeow_7e322e43.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\019_prefetch-d3dx9-d3dx11_0c6759ad.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\020_TranscodedWallpaper_1657b667.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\021_PowerShell-EventID-403_0fcd6b81.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\022_lolbin-d3dcompiler-injection_3d8a0fd5.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\023_LNK-cmd-Discord-FiveM_7506b82f.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\024_Generic-Cheat-Injection_5f743da0.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\025_Generic-Cheating-Detected-Loser_0a71def2.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\026_Generic-Bypass-Detected_eddae07d.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\027_dwm-prefetch-relaunch_e8ef0907.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\028_CrashDumps-T-M_473a46ed.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\029_DriverCheck_PWSH_77946e46.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\030_FiveMTaint-WinDef-MPLog_c9af6545.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\031_FiveM_Check_becb1bbc.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\032_Basic_Service_Check_feeea50b.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\033_Standard_File_Logs_-_Multi-Source_Correlation_a598c0b8.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\034_PVT_Windows_Defender_Entries_dc199166.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\035_PVT_Modified_Hitboxes_Files_Side_Modding__f126a9ff.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\036_PVT_Detect_Packed_File_Themida_WinLicense__5c959a12.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Amcache Cheat Family Names.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Amcache Executable Size Reduction.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Amcache Unsigned Executables.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Browser Memory Cheat Strings.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Cheat DLL Injection.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Cheat PE YARA Scan.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Check Fivem.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\CheckUefiSecureBootMismatch_OpenSavePidlMRU.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Correlated Execution Removal.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Correlated Private Game Thread.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Correlated Writable Module Thread.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Crash Dump Cheat Strings.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\CrashDumps-T-M.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Defender Detection History Wiped.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Defender MPLog Taint.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Deleted RPF.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Detect Generic External.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Detect Generic Spoofer.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Detect Replace.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Detect VmProtect.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Detection DBG.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Discord ASAR Overrides.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Discord Sentry Scope Data.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Driver Install Log Strings.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\DusmSvc Module Whitelist.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\DWM Prefetch Relaunch.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\dwm-prefetch-relaunch.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\EFI Boot Loader Log Scan.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Emac ID Marker.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Evtx Cheat Archive String.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Executed And Deleted.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\FiveM Dump Cheat Loader YARA.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\FiveM Instance Cheat Files.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\FiveM Process Module Injection.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\FiveM Remote Directory.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\FiveMTaint-WinDef-MPLog.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Fonts Java Dropper.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Geist Test Probe.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Generic Bypass Method Checks.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Generic Cheat YARA Scan.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Generic Hide Method.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Generic-Bypass-Detected.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Generic-Cheat-Injection.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Generic-Cheating-Detected-Loser.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\GTA5 Windowed Setting.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\g_DriverCheck_PWSH.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\java-dropper-iqvw64e.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\LNK Shortcut Cheat Command.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\LNK-cmd-Discord-FiveM.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\lolbin-d3dcompiler-injection.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\MPLog PowerShell Commands.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\NVIDIA Cheat Overlay.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\NVIDIA Protected Processes.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\PowerShell-EventID-403.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch Corrupted.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch D3D Cluster Rules.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch D3D DLL Logs.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch Deleted.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch Deletion Recency.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch DirectX DLL Hit.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch DLL Cluster Cheat.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch File Integrity.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch Files.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch Loader Integrity.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch Path Tampering.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch Sec Change Sequence.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch System Tool Injection.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Prefetch Tool DirectX DLL Hit.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\prefetch-d3dx9-d3dx11.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\prefetch-gdi32full-integrity.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Process Memory Cheat Strings.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\PSReadline Directory Injection.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\README-correlated.md
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Recently Compile Files.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Recycle Bin Subdirectories.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Scheduled Task Cheat XML.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\scoot.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Scored Prefetch Candidates.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\ShadowPlay Capture Log.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Shimcache Cheat YARA Scan.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Startup Trash Method Bypass.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Steam Crash Dump YARA.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\SysMain Prefetch Stale.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\SysMain Prefetch Trash Bypass.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\SysMain-prefetch-stale.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\System32 DLL Injection Scan.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Temp Java Dropper.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Temp Log Hook Strings.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\TPM_WBCL_CurrentBoot_Logger_Detections.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Transcoded Wallpaper Timestamp.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\TranscodedWallpaper.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Trash Method Bypass Process.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Trash-Method-Bypass-NDS.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\UEFI Boot Entry Log Scan.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\UEFI Boot0001 Log Scan.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\UserAssist Cheat Executable.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\USN Deleted Temp Artifacts.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\USN Self Destruct Detection.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\USN-journal-320-328.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\USN-journal-IOCs.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\WER Report Cheat DLLs.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\WER-d3dx-xinput-pyMeow.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Windows Defender Status.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Zero Compile Time.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\CheckUefiSecureBootMismatch_OpenSavePidlMRU.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Correlated gameplay indicators.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\CrashDumps-T-M.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\000_g_Overlay_d58674c6.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\001_g_Prefetch_72edd4de.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\002_g_WinDef_c16d8e70.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\003_g_Powershell_b1bada12.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\004_g_M_Asar_e8698b19.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\005_g_M_Test_c5521ce0.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\006_g_M_Capture_83eac1bf.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\007_g_M_Prefetch_b6e32c62.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\008_g_C_Sub_Bypass_4177d647.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\009_g_M_Prefetch_Logs_5797a8c6.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\010_g_M_test_overlay_vidia_082af191.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\011_CheckUefiSecureBootMismatch_OpenSavePidlMRU_2868585f.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\012_Trash-Method-Bypass-NDS_c02014cf.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\013_SysMain-prefetch-stale_97f6f253.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\014_TPM_WBCL_CurrentBoot_Logger_Detections_813ad375.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\015_prefetch-gdi32full-integrity_a806d0fb.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\016_USN-journal-320-328_375f356a.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\017_USN-journal-IOCs_87acc6ef.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\018_WER-d3dx-xinput-pyMeow_7e322e43.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\019_prefetch-d3dx9-d3dx11_0c6759ad.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\020_TranscodedWallpaper_1657b667.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\021_PowerShell-EventID-403_0fcd6b81.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\022_lolbin-d3dcompiler-injection_3d8a0fd5.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\023_LNK-cmd-Discord-FiveM_7506b82f.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\024_Generic-Cheat-Injection_5f743da0.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\025_Generic-Cheating-Detected-Loser_0a71def2.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\026_Generic-Bypass-Detected_eddae07d.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\027_dwm-prefetch-relaunch_e8ef0907.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\028_CrashDumps-T-M_473a46ed.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\029_DriverCheck_PWSH_77946e46.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\030_FiveMTaint-WinDef-MPLog_c9af6545.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\031_FiveM_Check_becb1bbc.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\032_Basic_Service_Check_feeea50b.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\033_Standard_File_Logs_-_Multi-Source_Correlation_a598c0b8.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\034_PVT_Windows_Defender_Entries_dc199166.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\035_PVT_Modified_Hitboxes_Files_Side_Modding__f126a9ff.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\036_PVT_Detect_Packed_File_Themida_WinLicense__5c959a12.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\custom_obfuscate\report.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\dwm-prefetch-relaunch.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\echo-strings-a.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\echo-strings-b.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\echo-strings-original.json.disabled
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\FiveMTaint-WinDef-MPLog.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Generic-Bypass-Detected.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Generic-Cheat-Injection.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Generic-Cheating-Detected-Loser.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\g_DriverCheck_PWSH.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\java-dropper-iqvw64e.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\LNK-cmd-Discord-FiveM.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\lolbin-d3dcompiler-injection.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\PowerShell-EventID-403.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\prefetch-d3dx9-d3dx11.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\prefetch-gdi32full-integrity.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Appinfo.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Brave.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Chrome.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Discord.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings DiscordCanary.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings DnsCache.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings DPS.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Eventlog.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Explorer.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Lsass.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Msedge.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Nissrv.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Opera.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings PcaSvc.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Sysmain.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings Taskhostw.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\SysMain-prefetch-stale.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\TPM_WBCL_CurrentBoot_Logger_Detections.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\TranscodedWallpaper.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Trash-Method-Bypass-NDS.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\USN-journal-320-328.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\USN-journal-IOCs.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\WER-d3dx-xinput-pyMeow.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\000_10cc3940-e60a-4429-8b3c-8d65f3d1b58c.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\001_b9af9aa6-c7cf-46f4-b4c5-eab2177aae14.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\002_1d28885b-67d8-46f3-80b5-b5725db85272.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\003_23643485-56d1-4836-b9ce-772a816ca246.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\004_f9c992cc-2cfa-4ac6-890e-5374abe246f8.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\005_1e17338d-876f-4917-a692-dc7a9200b1e1.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\006_8721e485-4edd-41f8-b817-d8dbc98945de.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\007_9690006a-150c-478e-98ff-be03ff430bd2.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\008_5d9593d3-0f9f-4650-a738-eab7b3b3a898.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\009_c11a787c-0156-4321-ad93-6e3b228e14fe.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\01-cheat-brand-strings.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\010_133c69d2-0c35-4eed-ba6a-b987ef46faa4.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\011_a21dba08-2f04-4369-b366-63966ff6e725.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\012_35b41e03-1770-4803-bb77-80596dcf8890.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\013_751ec1f2-725e-496c-917b-b8fb2512e1e5.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\014_c0f4ba85-8c4c-4b14-ad0f-ed7e22691928.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\015_ca717f84-f731-4ebf-b335-f62c9329c990.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\016_e2fdab3c-ea02-4815-a27f-ca60f7f851ce.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\017_1b7d1d02-7142-4d82-a215-c329aa83eb5a.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\018_657c73a1-cf16-4e4c-99bd-dda4a9773f02.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\019_7f2539f1-fc58-4f84-94e0-d4ed8f014605.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\02-process-injection.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\020_9d77a0ad-d67d-4091-b39c-63d1b5bbb51f.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\021_b280486d-a14b-4e60-b0f7-e676e858ee1c.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\022_d8a45f6e-0112-45fe-9d1f-42f784af7a9f.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\023_6a680f23-641d-4b11-ba8c-087221295810.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\024_9f79f989-6c9d-4521-8e5f-ea09c8bda346.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\03-credential-dumping.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\04-known-cheat-artifacts.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.StaticWorker.exe
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.StaticWorker.dll
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.StaticWorker.deps.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.StaticWorker.runtimeconfig.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\1ML_96b806f6-08c0-44bf-bbff-e056e502ae32.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\333_7bc9bca0-2be3-4eff-98f2-b767ecb4ae1a.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\3am_2a6a4918-4a90-4dc3-b72a-d40727719d3d.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\444_68c309b2-065b-4320-aadd-896142328031.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Advanced Threat Hunting.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\anybodyelse_ec9a1f01-6b6f-4f11-a9ce-4431f8243ced.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\AQUADELIC_a805bf7a-c233-492a-8596-b13a8ef87f39.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\AUTOBAHN_4418d0e9-09e0-448e-a5d5-2cd920bb75da.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\BACKSTAGE_7246ade1-b0db-4fd9-91df-c3f7a01dadd2.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Bela Vista_743f2820-7703-4cb3-b31f-32321da8d4fe.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Buttons_1773068c-9aa1-404a-9bcd-eddffbd4d89a.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Check Anydesk.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\CHEIO DE PRAGUINHA_bd3572d5-05d7-4213-afd7-21a4c49a705c.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\COLD_fbf27173-8501-4550-98c5-e71f396718ca.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\COLETE_227a7959-565e-4250-9872-3b4aa089c12c.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Command History and AnyDesk Activity.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Critical Service State Check.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Deluxe_3e36cd38-c9e3-45ea-a9c8-346bb0ebba5e.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Detecting Bad Cheatings_236b5a1c-0204-4c3c-82e3-c96d117135fa.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Detecting Generic Cheats_013255c3-27d9-454d-9b31-b2fa59f02d9b.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Detection Codes_4212cd82-d232-442c-89f3-53329d70431c.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\ETIQUETA_a5ca4ccd-4d62-49c3-b9a6-31952d021f93.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Excuses Detection_2ef3a00d-94ac-417f-9926-ba241c100442.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Fashion Killa_8c74f013-bbe4-416d-bc2c-8d0b3c86d011.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Fcking Generic Cheats_4f97704a-f076-4dc6-b806-89e6c405c027.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\FFM_f0eeda3f-1872-4a0a-af65-daf772ca4ea2.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\FIELD TRIP_823180a8-07c2-4251-aeed-3cb806694fb5.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Finfinfin_d62cf5b6-ecd6-4e6d-872a-2676790e9d07.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Generic Bypass Methods_fa0a00e6-3af0-4a03-bb05-517958ae0e21.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Godly_caa50c91-8033-4cb9-8d49-a3648a672735.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\g_C _ Sub Bypass_4177d647-e68a-7c21-b09b-77d7f7c5d529.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\g_M _ Asar_e8698b19-7e69-a64f-1494-5b66f61cb15e.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\g_M _ Capture_83eac1bf-4e61-3fee-636c-617c9b70b91e.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\g_M _ Prefetch Logs_5797a8c6-4d16-eca3-a344-68a7fad0a489.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\g_M _ Prefetch_b6e32c62-e81f-c74c-64c3-5358406608a1.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\g_M _ test overlay vidia_082af191-c23c-f08a-d35b-ac53d75d7d88.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\g_M _ Test_c5521ce0-94db-76d3-c115-7a8264475e5b.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\g_Overlay_d58674c6-eb1f-e8de-7736-c9cc89522497.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\g_Powershell_b1bada12-85c8-190c-b73b-79bf82baca9a.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\g_Prefetch_72edd4de-384e-69ee-35ed-a833275fcaa8.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\g_WinDef_c16d8e70-9302-4f67-ebe2-2a0af86c512c.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\has to be you_8d4f2d82-97ed-40a2-979c-dc77af98f775.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Hate Bein Sober_4474c1bd-c365-421c-9696-83fdba809a3e.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\heaven scent_ed80c2d5-bbc0-4ca3-9e7b-403678828f25.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Hell Detection_0d7c0478-4cd3-4898-86a1-0d49a205c6f3.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Jacobs Ladder_de53cdb0-3b74-430b-8da8-dd21ea987bb0.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\KRYD_296fe4e5-0dbd-48cb-a145-c1d712f22b39.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\le fleur_ac5dbdaa-ddc2-4c37-9835-fbcb8fabe731.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\LEGACY_b047ed0d-964a-4824-a6d0-3ddf132b5dbb.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\MIGOS_cbb38da6-2bc3-435f-924c-b63eb98cdeb0.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Nice For What_dc4d6de6-fc76-48d3-9413-6bf2681700d9.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\no bad grades_5c64ebf7-e726-4552-ab4d-763beba03f9e.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\OPEN YOUR MIND_6bd8840f-3805-403a-85e4-0485988681d1.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\PLUG_d818f3b8-8589-4b38-891f-932d928d3628.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Purpose_4f905412-a8a1-41ae-8560-1a7bcf5455cb.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\resonance_ac457200-7236-460b-b4dd-b16c1888ea5c.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Running Experiments_8187de60-4f8b-49d0-b932-2eaa2647f24c.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Searching Suspected Archives_0bc3f904-020e-44e0-b1de-b97be2da90d1.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Searching Suspicious Files_393ca69c-a3d5-4d62-ad97-312f1206d431.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\SENSIVEL_dc14d576-3558-4eeb-9c96-dc0644af945a.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Service DLL Writable Location.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\sprezza_e4f55cd2-e305-49dd-9da0-59bb87f6f595.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\TEMAKI APERTADO_4eb7af15-b14f-437f-8827-1bfe97a89e69.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\V de Vilao_5f24844d-63da-4c6a-9bdd-f53cacec649d.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\VAGABUNDO DE LUXO_e9ec00c0-b49b-4fe5-b5e5-564becaa90dc.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\Waves_37c569ef-3bb0-4cb7-9bd8-9d0725cc14e6.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\we think too much_c3739941-d1cd-40d5-b82b-7ff8311fc44d.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\WI_69ce42b2-f612-4ed0-ab1d-86a036d30f27.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\Customs\YSL_1b07a1a2-613a-4fb0-a5d1-781f7d5e25e1.js
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\Strings FiveM Detection Names.txt
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\strings\strings_517_sha1.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\yara\05-user-provided-artifact-hashes.yar
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.UI.exe
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.UI.deps.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.UI.runtimeconfig.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.UI.dll
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.UI.pdb
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\System.Management.dll
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.Core.pdb
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\bin\Release\net8.0-windows\EchoScanner.Detectors.pdb
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI.csproj.AssemblyReference.cache
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\obj\Release\net8.0-windows\Controls\EchoLogo.baml
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\obj\Release\net8.0-windows\MainWindow.baml
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\obj\Release\net8.0-windows\Views\CompletionView.baml
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\obj\Release\net8.0-windows\Views\ScanningView.baml
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\obj\Release\net8.0-windows\Controls\EchoLogo.g.cs
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\obj\Release\net8.0-windows\MainWindow.g.cs
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\obj\Release\net8.0-windows\Views\CompletionView.g.cs
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\obj\Release\net8.0-windows\Views\ScanningView.g.cs
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\obj\Release\net8.0-windows\App.g.cs
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI_MarkupCompile.cache
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI.g.resources
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI.AssemblyInfoInputs.cache
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI.AssemblyInfo.cs
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI.csproj.CoreCompileInputs.cache
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI.sourcelink.json
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScan.588E2C32.Up2Date
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI.dll
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\obj\Release\net8.0-windows\refint\EchoScanner.UI.dll
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI.pdb
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\obj\Release\net8.0-windows\EchoScanner.UI.genruntimeconfig.cache
+C:\Users\victo\OneDrive\Desktop\scanner\EchoScanner\EchoScanner\obj\Release\net8.0-windows\ref\EchoScanner.UI.dll

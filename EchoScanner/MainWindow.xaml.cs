@@ -4,7 +4,6 @@ using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Animation;
 using System.Diagnostics;
-using System.IO;
 using EchoScanner.Core.Models;
 using EchoScanner.Core.Services;
 using EchoScanner.UI.Services;
@@ -25,39 +24,7 @@ public partial class MainWindow : Window
     public MainWindow()
     {
         InitializeComponent();
-        var backgroundVideoPath = Path.Combine(AppContext.BaseDirectory, "charles do bronx.mp4");
-        if (!File.Exists(backgroundVideoPath))
-        {
-            var embeddedVideoName = typeof(MainWindow).Assembly.GetManifestResourceNames()
-                .FirstOrDefault(name => name.EndsWith("charles do bronx.mp4", StringComparison.OrdinalIgnoreCase));
-            if (embeddedVideoName != null)
-            {
-                var videoCacheDirectory = Path.Combine(Path.GetTempPath(), "EchoScanner");
-                Directory.CreateDirectory(videoCacheDirectory);
-                backgroundVideoPath = Path.Combine(videoCacheDirectory, "charles do bronx.mp4");
-                using var embeddedVideo = typeof(MainWindow).Assembly.GetManifestResourceStream(embeddedVideoName);
-                if (embeddedVideo != null)
-                {
-                    using var cachedVideo = File.Create(backgroundVideoPath);
-                    embeddedVideo.CopyTo(cachedVideo);
-                }
-            }
-        }
-        if (File.Exists(backgroundVideoPath))
-        {
-            BackgroundVideo.Source = new System.Uri(backgroundVideoPath, System.UriKind.Absolute);
-            BackgroundVideo.MediaEnded += (_, _) =>
-            {
-                BackgroundVideo.Position = TimeSpan.Zero;
-                BackgroundVideo.Play();
-            };
-            BackgroundVideo.MediaFailed += (_, _) => BackgroundVideo.Visibility = Visibility.Collapsed;
-        }
-        Loaded += (_, _) =>
-        {
-            if (BackgroundVideo.Source != null) BackgroundVideo.Play();
-            DeclineButton.Focus();
-        };
+        Loaded += (_, _) => DeclineButton.Focus();
         UpdatePinSlots();
         Closed += (_, _) => _activeScanView?.StopTimer();
     }
@@ -184,15 +151,29 @@ public partial class MainWindow : Window
         BeginScanButton.Focus();
     }
 
-    private void TitleBar_MouseLeftButtonDown(object sender, MouseButtonEventArgs e)
+    // Arrastar a janela pela barra superior (ou por qualquer área livre) sem
+    // interceptar cliques em botões, caixas de texto ou conteúdo rolável.
+    private void WindowSurface_MouseLeftButtonDown(object sender, MouseButtonEventArgs e)
     {
-        if (e.ChangedButton == MouseButton.Left && e.LeftButton == MouseButtonState.Pressed)
-        {
-            try { DragMove(); } catch (InvalidOperationException) { }
-        }
+        if (e.ChangedButton != MouseButton.Left || e.LeftButton != MouseButtonState.Pressed) return;
+        if (IsInteractive(e.OriginalSource as DependencyObject)) return;
+        try { DragMove(); } catch (InvalidOperationException) { }
     }
 
-    private void MinimizeButton_Click(object sender, RoutedEventArgs e) => WindowState = WindowState.Minimized;
+    private static bool IsInteractive(DependencyObject? source)
+    {
+        while (source != null)
+        {
+            if (source is Button || source is TextBox || source is ScrollViewer ||
+                source is Slider || source is CheckBox || source is RadioButton ||
+                source is System.Windows.Controls.Primitives.ButtonBase ||
+                source is System.Windows.Controls.Primitives.Thumb)
+                return true;
+            source = VisualTreeHelper.GetParent(source);
+        }
+        return false;
+    }
+
     private void CloseButton_Click(object sender, RoutedEventArgs e) => Close();
     private void MainFrame_Navigated(object sender, System.Windows.Navigation.NavigationEventArgs e)
     {

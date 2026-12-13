@@ -24,7 +24,6 @@
 
   <ItemGroup>
     <EmbeddedResource Include="appsettings.json" LogicalName="EchoScanner.Embedded/appsettings.json" />
-    <EmbeddedResource Include="..\..\charles do bronx.mp4" LogicalName="EchoScanner.Embedded/charles do bronx.mp4" />
     <EmbeddedResource Include="Resources\hollows_hunter.exe" LogicalName="EchoScanner.Embedded/hollows_hunter.exe" />
     <EmbeddedResource Include="Resources\ThirdPartyNotices-HollowsHunter.txt" LogicalName="EchoScanner.Embedded/ThirdPartyNotices-HollowsHunter.txt" />
     <EmbeddedResource Include="Customs\**\*" LogicalName="EchoScanner.Embedded/Customs/%(RecursiveDir)%(Filename)%(Extension)" />

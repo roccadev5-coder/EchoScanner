@@ -14,12 +14,14 @@ namespace EchoScanner.UI.Views;
 public partial class ScanningView : Page
 {
     private const double ProgressBarWidth = 430;
+    private const double SceneSwitchSeconds = 2.6;
     private readonly Stopwatch _animationClock = new();
     private readonly List<FallingGear> _gears = new();
     private bool _isAnimating;
-    private ScanScene _scene;
+    private double _lastSceneSwitch;
+    private ScanScene _scene = ScanScene.Gears;
 
-    private enum ScanScene { Magnifier, Gears, Analysis }
+    private enum ScanScene { Magnifier, Gears }
 
     private sealed record FallingGear(FrameworkElement Element, RotateTransform Rotation,
         double X, double Size, double Offset, double Duration, double Spin);
@@ -29,6 +31,7 @@ public partial class ScanningView : Page
         InitializeComponent();
         BuildGears();
         BuildAnalysisTrack();
+        UpdateSceneVisibility();
     }
 
     private void View_Loaded(object sender, RoutedEventArgs e)
@@ -36,6 +39,7 @@ public partial class ScanningView : Page
         if (_isAnimating) return;
         _isAnimating = true;
         _animationClock.Start();
+        _lastSceneSwitch = _animationClock.Elapsed.TotalSeconds;
         CompositionTarget.Rendering += AnimateScene;
         RenderScene(_animationClock.Elapsed.TotalSeconds);
     }
@@ -44,11 +48,20 @@ public partial class ScanningView : Page
 
     private void AnimateScene(object? sender, EventArgs e) => RenderScene(_animationClock.Elapsed.TotalSeconds);
 
+    // As cenas alternam sozinhas para que engrenagens e lupa estejam sempre se movendo.
     private void RenderScene(double seconds)
     {
+        if (seconds - _lastSceneSwitch >= SceneSwitchSeconds)
+        {
+            _lastSceneSwitch = seconds;
+            _scene = _scene == ScanScene.Gears ? ScanScene.Magnifier : ScanScene.Gears;
+            UpdateSceneVisibility();
+        }
+
         switch (_scene)
         {
             case ScanScene.Magnifier:
+                MagnifierSpin.Angle = seconds * 36;
                 double angle = seconds * .72;
                 MagnifierPosition.X = Math.Cos(angle) * 64 - 7;
                 MagnifierPosition.Y = Math.Sin(angle) * 64 - 7;
@@ -62,11 +75,14 @@ public partial class ScanningView : Page
                     gear.Rotation.Angle = seconds * gear.Spin + gear.Offset * 360;
                 }
                 break;
-            case ScanScene.Analysis:
-                // The repeating strip slides in both directions while covering the viewport.
-                AnalysisPosition.X = -105 + Math.Sin(seconds * .45) * 100;
-                break;
         }
+    }
+
+    private void UpdateSceneVisibility()
+    {
+        MagnifierScene.Visibility = _scene == ScanScene.Magnifier ? Visibility.Visible : Visibility.Collapsed;
+        GearScene.Visibility = _scene == ScanScene.Gears ? Visibility.Visible : Visibility.Collapsed;
+        AnalysisScene.Visibility = Visibility.Collapsed;
     }
 
     public void UpdateProgress(int percentage, string message, string category)
@@ -97,19 +113,7 @@ public partial class ScanningView : Page
 
         int percentage = Math.Clamp(progress.Percentage, 0, 100);
         string message = progress.Message ?? string.Empty;
-        // The engine supplies the phase. A new/unknown category must never prematurely show heuristics.
         ScanPhase phase = progress.Phase;
-        _scene = phase switch
-        {
-            ScanPhase.Initializing or ScanPhase.Processes => ScanScene.Magnifier,
-            ScanPhase.Heuristics => ScanScene.Analysis,
-            ScanPhase.CustomDetections => ScanScene.Gears,
-            _ => _scene
-        };
-
-        MagnifierScene.Visibility = _scene == ScanScene.Magnifier ? Visibility.Visible : Visibility.Collapsed;
-        GearScene.Visibility = _scene == ScanScene.Gears ? Visibility.Visible : Visibility.Collapsed;
-        AnalysisScene.Visibility = _scene == ScanScene.Analysis ? Visibility.Visible : Visibility.Collapsed;
         StatusMessage.Text = phase switch
         {
             ScanPhase.Initializing => "Collecting system information...",
@@ -138,11 +142,11 @@ public partial class ScanningView : Page
 
     private void BuildGears()
     {
-        AddGear(50, 18, .60, 5.8, 22, "#77777C");
-        AddGear(150, 24, .43, 4.5, -28, "#A0A0A5");
-        AddGear(255, 31, .34, 6.2, 19, "#C5C5C9");
-        AddGear(360, 22, .43, 5.5, -24, "#8C8C91");
-        AddGear(460, 27, .60, 7.2, 17, "#B0B0B5");
+        AddGear(60, 14, .60, 5.8, 22, "#77777C");
+        AddGear(150, 40, .43, 4.5, -28, "#A0A0A5");
+        AddGear(255, 22, .34, 6.2, 19, "#C5C5C9");
+        AddGear(370, 16, .43, 5.5, -24, "#8C8C91");
+        AddGear(460, 24, .60, 7.2, 17, "#B0B0B5");
     }
 
     private void AddGear(double x, double size, double offset, double duration, double spin, string color)
